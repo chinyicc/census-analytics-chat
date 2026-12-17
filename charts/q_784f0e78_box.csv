@@ -1,0 +1,64 @@
+country,region,area_code,median_age
+Canada,Yukon,6001,45.5
+Canada,Nunavut,6201,40.4
+Canada,Nunavut,6203,43.5
+Canada,Nunavut,6205,49.0
+USA,Arkansas,05001,47.6
+USA,Arkansas,05003,46.8
+USA,Arkansas,05005,44.0
+USA,Arkansas,05007,45.0
+USA,Arkansas,05009,45.1
+USA,Arkansas,05011,43.1
+USA,Arkansas,05013,38.4
+USA,Arkansas,05015,46.4
+USA,Arkansas,05017,37.0
+USA,Arkansas,05019,51.4
+USA,Arkansas,05021,43.3
+USA,Arkansas,05023,37.1
+USA,California,06001,47.4
+USA,California,06003,45.4
+USA,California,06005,44.2
+USA,California,06007,45.0
+USA,California,06009,46.6
+USA,California,06011,43.6
+USA,California,06013,40.2
+USA,California,06015,41.2
+USA,Illinois,17001,37.9
+USA,Illinois,17003,42.6
+USA,Illinois,17005,48.4
+USA,Illinois,17007,50.6
+USA,Maine,23001,43.8
+USA,Maine,23003,43.5
+USA,Maine,23005,40.4
+USA,Maine,23007,42.9
+USA,Maine,23009,43.9
+USA,Maine,23011,45.1
+USA,Maine,23013,43.3
+USA,Maine,23015,44.1
+USA,Maine,23017,39.2
+USA,Maine,23019,46.8
+USA,Maine,23021,36.2
+USA,Maine,23023,50.4
+USA,Nevada,32001,43.0
+USA,Nevada,32003,44.0
+USA,Nevada,32005,45.4
+USA,Nevada,32007,43.7
+USA,Nevada,32009,40.6
+USA,Nevada,32011,44.1
+USA,Nevada,32013,45.2
+USA,New Jersey,34001,42.0
+USA,New Jersey,34003,48.3
+USA,New Jersey,34005,43.0
+USA,New Jersey,34007,39.8
+USA,New Jersey,34009,44.0
+USA,Oregon,41001,41.7
+USA,Oregon,41003,43.2
+USA,Oregon,41005,46.1
+USA,Oregon,41007,41.0
+USA,Oregon,41009,41.9
+USA,Oregon,41011,44.7
+USA,Oregon,41013,49.9
+USA,Oregon,41015,40.1
+USA,Oregon,41017,38.5
+USA,West Virginia,54001,47.8
+USA,West Virginia,54003,41.2

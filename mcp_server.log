@@ -1,0 +1,304 @@
+2026-12-12 16:45:30,855 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 16:45:31,114 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 16:45:31,114 census-mcp INFO both topics loaded in 1.2 s
+2026-12-12 16:45:31,228 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 16:45:31,290 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 16:45:52,143 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 16:45:52,227 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 16:45:52,228 census-mcp INFO both topics loaded in 0.3 s
+2026-12-12 16:45:53,859 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\lr_fa983005_regression.png
+2026-12-12 16:45:54,375 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 16:45:54,390 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 16:45:55,109 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\km_c7603ab7_bar.png
+2026-12-12 16:48:03,216 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 16:48:03,288 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 16:48:03,288 census-mcp INFO both topics loaded in 0.5 s
+2026-12-12 16:49:57,602 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 16:49:57,739 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 16:49:57,740 census-mcp INFO both topics loaded in 0.4 s
+2026-12-12 16:50:28,650 census-mcp WARNING tool error: Unknown group_by 'province'. Use one of: region, country, none.
+2026-12-12 16:51:57,782 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 16:51:57,857 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 16:51:57,858 census-mcp INFO both topics loaded in 0.4 s
+2026-12-12 16:52:31,960 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 16:52:32,033 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 16:52:32,033 census-mcp INFO both topics loaded in 0.3 s
+2026-12-12 16:53:05,505 census-mcp WARNING tool error: Unknown dataset_id 'census.canada'. Run query_census, run_linear_regression or run_kmeans first. Known ids: none yet.
+2026-12-12 16:53:45,021 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 16:53:45,109 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 16:53:45,109 census-mcp INFO both topics loaded in 0.3 s
+2026-12-12 16:55:36,195 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 16:55:36,281 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 16:55:36,281 census-mcp INFO both topics loaded in 0.6 s
+2026-12-12 16:57:20,259 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 16:57:20,406 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 16:57:20,406 census-mcp INFO both topics loaded in 0.5 s
+2026-12-12 17:00:31,507 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 17:00:31,661 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 17:00:31,662 census-mcp INFO both topics loaded in 0.5 s
+2026-12-12 17:01:40,221 census-mcp WARNING tool error: Give 2 to 4 features (you gave 5). Numeric columns: population, land_area_km2, pop_density, median_age, pct_age_65_plus, median_household_income, median_household_income_usd, pct_bachelor_or_higher, unemployment_rate, avg_household_size, pct_foreign_born.
+2026-12-12 17:03:31,924 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 17:03:31,990 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 17:03:31,991 census-mcp INFO both topics loaded in 0.4 s
+2026-12-12 17:07:19,599 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 17:07:19,656 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 17:07:19,656 census-mcp INFO both topics loaded in 0.5 s
+2026-12-12 17:08:56,859 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 17:08:56,920 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 17:08:56,921 census-mcp INFO both topics loaded in 0.3 s
+2026-12-12 17:09:28,932 census-mcp WARNING tool error: Unknown group_by 'province'. Use one of: region, country, none.
+2026-12-12 17:11:17,688 census-mcp ERROR plot failed
+Traceback (most recent call last):
+  File "C:\Users\chiny\Downloads\census_final_project\census_final_project\census_mcp_server.py", line 722, in plot_chart
+    fig, ax, t, data = drawer(res, chart_type, x, y, hue, title)
+                       ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chiny\Downloads\census_final_project\census_final_project\census_mcp_server.py", line 548, in _chart_query
+    order = (data.groupby(xcol)[metric].median().sort_values(ascending=False).index)
+             ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\chiny\anaconda3\Lib\site-packages\pandas\util\_decorators.py", line 336, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\chiny\anaconda3\Lib\site-packages\pandas\core\frame.py", line 10833, in groupby
+    return DataFrameGroupBy(
+        obj=self,
+    ...<6 lines>...
+        dropna=dropna,
+    )
+  File "C:\Users\chiny\anaconda3\Lib\site-packages\pandas\core\groupby\groupby.py", line 1095, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ~~~~~~~~~~~^
+        obj,
+        ^^^^
+    ...<4 lines>...
+        dropna=self.dropna,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\chiny\anaconda3\Lib\site-packages\pandas\core\groupby\grouper.py", line 901, in get_grouper
+    raise KeyError(gpr)
+KeyError: 'value'
+2026-12-12 17:11:17,774 census-mcp WARNING tool error: Could not draw the chart: KeyError: 'value'
+2026-12-12 17:12:01,054 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 17:12:01,126 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 17:12:01,127 census-mcp INFO both topics loaded in 0.4 s
+2026-12-12 17:12:24,816 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 17:12:24,887 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 17:13:02,902 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 17:13:02,995 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 17:13:02,996 census-mcp INFO both topics loaded in 0.4 s
+2026-12-12 17:13:43,082 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (csv-offline)
+2026-12-12 17:13:43,102 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (csv-offline)
+2026-12-12 17:13:43,102 census-mcp INFO both topics loaded in 0.1 s
+2026-12-12 17:13:44,425 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\q_53c08d8c_bar.png
+2026-12-12 17:13:46,257 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\lr_e7ddd408_regression.png
+2026-12-12 17:13:48,028 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\km_1444cb1c_scatter.png
+2026-12-12 17:13:49,077 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\q_014a930c_box.png
+2026-12-12 17:13:50,685 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\q_014a930c_histogram.png
+2026-12-12 17:13:50,721 census-mcp WARNING tool error: chart_type 'scatter' is refused for this query result: a query result has one metric only, a scatter needs two numeric axes. allowed_charts: bar, box, histogram.
+2026-12-12 17:13:51,524 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\q_4cd4b62f_box.png
+2026-12-12 17:13:52,240 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\q_80b4e3e9_histogram.png
+2026-12-12 17:13:52,747 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\lr_8ac17c3e_scatter.png
+2026-12-12 17:13:52,823 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 17:13:52,835 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 17:13:53,175 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\km_8302025e_bar.png
+2026-12-12 17:13:53,556 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\lr_6c875307_bar.png
+2026-12-12 17:13:54,464 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\lr_6c875307_regression.png
+2026-12-12 17:13:54,495 census-mcp WARNING tool error: chart_type 'regression' is refused for this linreg result: the regression chart needs exactly one feature. allowed_charts: bar, box, histogram, scatter, heatmap.
+2026-12-12 17:13:55,282 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\lr_2b080062_scatter.png
+2026-12-12 17:13:56,051 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\q_85884770_bar.png
+2026-12-12 17:13:56,754 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\lr_b15dbdde_box.png
+2026-12-12 17:13:58,565 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\km_50eb04d1_heatmap.png
+2026-12-12 17:13:58,731 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 17:13:58,742 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 17:13:59,144 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\km_ae68c4d0_box.png
+2026-12-12 17:13:59,246 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 17:13:59,256 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 17:13:59,783 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\km_514114f3_box.png
+2026-12-12 17:13:59,937 census-mcp WARNING tool error: chart_type 'regression' is refused for this kmeans result: KMeans has no fitted line; use scatter to see the clusters. allowed_charts: bar, box, histogram, scatter, heatmap.
+2026-12-12 17:14:00,745 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\km_f3fe14f9_scatter.png
+2026-12-12 17:14:01,455 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\q_a5ec7aba_box.png
+2026-12-12 17:14:02,532 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\lr_7a3701bc_heatmap.png
+2026-12-12 17:14:04,024 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\km_76f52457_histogram.png
+2026-12-12 17:14:04,770 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\q_5285228d_histogram.png
+2026-12-12 17:14:05,616 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\q_6ee252bc_histogram.png
+2026-12-12 17:14:05,659 census-mcp WARNING tool error: chart_type 'heatmap' is refused for this query result: a query result has one metric only, a heatmap needs several. allowed_charts: bar, box, histogram.
+2026-12-12 17:14:06,523 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\q_decbbc4e_bar.png
+2026-12-12 17:14:07,478 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\q_ad90487d_bar.png
+2026-12-12 17:14:08,256 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\lr_7240b2fb_scatter.png
+2026-12-12 17:14:09,258 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\km_a992eaf8_scatter.png
+2026-12-12 17:14:10,284 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\lr_e84f8561_regression.png
+2026-12-12 17:14:11,685 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\lr_fa983005_regression.png
+2026-12-12 17:14:11,709 census-mcp WARNING tool error: chart_type 'regression' is refused for this linreg result: the regression chart needs exactly one feature. allowed_charts: bar, box, histogram, scatter, heatmap.
+2026-12-12 17:14:12,465 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\lr_7240b2fb_scatter.png
+2026-12-12 17:14:13,529 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\q_ecca7de5_box.png
+2026-12-12 17:14:14,444 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\lr_b798aa46_scatter.png
+2026-12-12 17:14:14,644 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 17:14:14,660 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 17:14:15,248 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\km_408b5d89_bar.png
+2026-12-12 17:14:16,056 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\km_f93e9a83_heatmap.png
+2026-12-12 17:14:16,870 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\km_d323e8d4_heatmap.png
+2026-12-12 17:14:16,948 census-mcp WARNING tool error: chart_type 'regression' is refused for this kmeans result: KMeans has no fitted line; use scatter to see the clusters. allowed_charts: bar, box, histogram, scatter, heatmap.
+2026-12-12 17:14:17,680 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\census_agent_ft\recorded_charts\km_0dd7e855_scatter.png
+2026-12-12 23:34:10,108 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 23:34:10,209 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 23:34:10,210 census-mcp INFO both topics loaded in 1.0 s
+2026-12-12 23:38:07,422 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\q_784f0e78_bar.png
+2026-12-12 23:38:51,701 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 23:38:51,774 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 23:38:51,774 census-mcp INFO both topics loaded in 0.5 s
+2026-12-12 23:39:52,001 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\q_f1c55714_box.png
+2026-12-12 23:40:33,417 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 23:40:33,473 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 23:40:33,473 census-mcp INFO both topics loaded in 0.5 s
+2026-12-12 23:41:35,221 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\q_e82f833b_box.png
+2026-12-12 23:42:15,997 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 23:42:16,064 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 23:42:16,064 census-mcp INFO both topics loaded in 0.5 s
+2026-12-12 23:43:12,890 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\lr_e84f8561_regression.png
+2026-12-12 23:43:51,984 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 23:43:52,066 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 23:43:52,067 census-mcp INFO both topics loaded in 0.4 s
+2026-12-12 23:44:48,871 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\lr_155d7de9_regression.png
+2026-12-12 23:45:29,277 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 23:45:29,344 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 23:45:29,344 census-mcp INFO both topics loaded in 0.5 s
+2026-12-12 23:46:30,720 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\lr_7c7f00f9_regression.png
+2026-12-12 23:47:14,802 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 23:47:14,856 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 23:47:14,856 census-mcp INFO both topics loaded in 0.5 s
+2026-12-12 23:48:18,932 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\km_3f7b87b8_scatter.png
+2026-12-12 23:49:21,214 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 23:49:21,279 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 23:49:21,279 census-mcp INFO both topics loaded in 0.5 s
+2026-12-12 23:51:18,784 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\km_c9ad0026_scatter.png
+2026-12-12 23:52:29,212 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 23:52:29,280 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 23:52:29,280 census-mcp INFO both topics loaded in 0.5 s
+2026-12-12 23:54:34,342 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\km_4910c9c4_scatter.png
+2026-12-12 23:57:32,375 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-12 23:57:32,428 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-12 23:57:32,428 census-mcp INFO both topics loaded in 0.5 s
+2026-12-12 23:59:24,956 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\q_784f0e78_bar.png
+2026-12-13 00:11:09,450 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\q_784f0e78_box.png
+2026-12-13 00:18:21,315 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-13 00:18:21,386 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-13 00:18:21,386 census-mcp INFO both topics loaded in 0.5 s
+2026-12-13 00:29:57,599 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-13 00:29:57,668 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-13 00:29:57,668 census-mcp INFO both topics loaded in 0.6 s
+2026-12-13 00:38:19,358 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-13 00:38:19,434 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-13 00:38:19,435 census-mcp INFO both topics loaded in 0.6 s
+2026-12-13 00:55:48,962 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\km_c9ad0026_scatter.png
+2026-12-13 01:15:56,877 census-mcp INFO chart C:\Users\chiny\Downloads\census_final_project\census_final_project\charts\km_c9ad0026_heatmap.png
+2026-12-13 01:30:40,000 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-13 01:30:40,303 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-13 01:30:40,310 census-mcp INFO both topics loaded in 1.2 s
+2026-12-13 01:46:34,650 census-mcp INFO chart charts\q_4211bb12_box.png
+2026-12-13 02:33:25,600 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-13 02:33:25,673 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-13 02:33:25,674 census-mcp INFO both topics loaded in 1.0 s
+2026-12-13 02:38:32,459 census-mcp INFO chart charts\q_784f0e78_bar.png
+2026-12-13 02:40:52,837 census-mcp INFO chart charts\q_784f0e78_bar.png
+2026-12-13 02:41:57,204 census-mcp INFO chart charts\q_784f0e78_box.png
+2026-12-13 02:44:28,618 census-mcp INFO chart charts\lr_fa983005_regression.png
+2026-12-13 02:46:26,118 census-mcp INFO chart charts\lr_fa983005_scatter.png
+2026-12-13 02:48:14,887 census-mcp INFO chart charts\lr_fa983005_scatter.png
+2026-12-13 02:51:48,943 census-mcp INFO chart charts\q_d638c10f_bar.png
+2026-12-13 02:53:08,868 census-mcp INFO chart charts\q_d638c10f_box.png
+2026-12-13 02:57:48,084 census-mcp INFO loaded census.canada: 292 messages, 292 unique rows, offsets 0-291 (kafka)
+2026-12-13 02:57:48,192 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-13 02:57:48,192 census-mcp INFO both topics loaded in 0.9 s
+2026-12-13 03:00:40,895 census-mcp INFO loaded census.canada: 584 messages, 292 unique rows, offsets 0-583 (kafka)
+2026-12-13 03:00:40,972 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-13 03:02:44,096 census-mcp INFO loaded census.canada: 584 messages, 292 unique rows, offsets 0-583 (kafka)
+2026-12-13 03:02:44,161 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-13 03:02:44,161 census-mcp INFO both topics loaded in 0.7 s
+2026-12-13 03:03:47,863 census-mcp INFO chart charts\q_10bc88fc_bar.png
+2026-12-13 03:06:02,483 census-mcp INFO chart charts\q_248a64cb_bar.png
+2026-12-13 03:07:23,113 census-mcp WARNING tool error: Unknown agg 'top_n'. Use one of: mean, median, sum, count.
+2026-12-13 03:09:12,903 census-mcp INFO chart charts\q_11a3f56e_bar.png
+2026-12-13 03:11:18,745 census-mcp INFO chart charts\q_827998bd_bar.png
+2026-12-13 03:13:10,417 census-mcp INFO chart charts\lr_e84f8561_regression.png
+2026-12-13 03:15:10,016 census-mcp WARNING tool error: chart_type 'regression' is refused for this linreg result: the regression chart needs exactly one feature. allowed_charts: bar, box, histogram, scatter, heatmap.
+2026-12-13 03:15:55,469 census-mcp INFO chart charts\lr_6aab925d_scatter.png
+2026-12-13 03:17:58,244 census-mcp INFO chart charts\lr_fe88e02c_scatter.png
+2026-12-13 03:19:58,403 census-mcp WARNING tool error: chart_type 'regression' is refused for this query result: a query result has no fitted model. allowed_charts: bar, box, histogram.
+2026-12-13 03:20:35,211 census-mcp INFO chart charts\q_549e4e36_bar.png
+2026-12-13 03:22:26,618 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-13 03:22:26,668 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-13 03:22:27,104 census-mcp INFO chart charts\km_7d40bd06_bar.png
+2026-12-13 03:24:15,818 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-13 03:24:15,857 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-13 03:24:16,536 census-mcp INFO chart charts\km_1055148f_bar.png
+2026-12-13 03:26:23,150 census-mcp INFO chart charts\km_f937f29d_heatmap.png
+2026-12-13 03:28:36,557 census-mcp INFO chart charts\lr_e84f8561_regression.png
+2026-12-13 03:31:05,119 census-mcp INFO chart charts\q_5a8f9f37_bar.png
+2026-12-13 03:32:52,964 census-mcp WARNING tool error: Unknown group_by 'province'. Use one of: region, country, none.
+2026-12-13 03:34:24,857 census-mcp INFO chart charts\q_ecdc061f_bar.png
+2026-12-13 03:36:05,041 census-mcp WARNING tool error: Unknown group_by 'state'. Use one of: region, country, none.
+2026-12-13 03:37:51,123 census-mcp INFO chart charts\q_07c311fb_bar.png
+2026-12-15 23:10:11,368 census-mcp INFO loaded census.canada: 584 messages, 292 unique rows, offsets 0-583 (kafka)
+2026-12-15 23:10:11,464 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-15 23:10:11,464 census-mcp INFO both topics loaded in 3.5 s
+2026-12-15 23:11:21,139 census-mcp INFO chart charts\q_c4fd46f8_bar.png
+2026-12-15 23:12:13,513 census-mcp INFO chart charts\q_c4fd46f8_box.png
+2026-12-15 23:13:55,661 census-mcp INFO chart charts\lr_7eab04be_regression.png
+2026-12-15 23:15:10,699 census-mcp INFO chart charts\lr_7eab04be_scatter.png
+2026-12-15 23:16:52,864 census-mcp INFO chart charts\km_c9ad0026_scatter.png
+2026-12-15 23:18:21,742 census-mcp INFO chart charts\km_c9ad0026_heatmap.png
+2026-12-15 23:19:55,033 census-mcp INFO chart charts\km_c9ad0026_scatter.png
+2026-12-15 23:23:01,185 census-mcp INFO chart charts\km_c9ad0026_histogram.png
+2026-12-15 23:29:17,725 census-mcp INFO loaded census.canada: 584 messages, 292 unique rows, offsets 0-583 (kafka)
+2026-12-15 23:29:17,795 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-15 23:29:17,795 census-mcp INFO both topics loaded in 0.5 s
+2026-12-15 23:30:24,290 census-mcp INFO chart charts\q_10bc88fc_bar.png
+2026-12-15 23:32:59,161 census-mcp INFO chart charts\q_248a64cb_bar.png
+2026-12-15 23:34:15,321 census-mcp WARNING tool error: Unknown agg 'top_n'. Use one of: mean, median, sum, count.
+2026-12-15 23:35:39,169 census-mcp INFO chart charts\q_11a3f56e_bar.png
+2026-12-15 23:37:48,095 census-mcp INFO chart charts\q_827998bd_bar.png
+2026-12-15 23:39:39,812 census-mcp INFO chart charts\lr_e84f8561_regression.png
+2026-12-15 23:41:24,455 census-mcp WARNING tool error: chart_type 'regression' is refused for this linreg result: the regression chart needs exactly one feature. allowed_charts: bar, box, histogram, scatter, heatmap.
+2026-12-15 23:41:59,661 census-mcp INFO chart charts\lr_6aab925d_scatter.png
+2026-12-15 23:43:45,262 census-mcp INFO chart charts\lr_fe88e02c_scatter.png
+2026-12-15 23:45:36,016 census-mcp WARNING tool error: chart_type 'regression' is refused for this query result: a query result has no fitted model. allowed_charts: bar, box, histogram.
+2026-12-15 23:46:10,034 census-mcp INFO chart charts\q_549e4e36_bar.png
+2026-12-15 23:48:21,155 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-15 23:48:21,197 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-15 23:48:21,804 census-mcp INFO chart charts\km_7d40bd06_bar.png
+2026-12-15 23:50:17,311 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-15 23:50:17,364 census-mcp INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-15 23:50:17,998 census-mcp INFO chart charts\km_1055148f_bar.png
+2026-12-15 23:52:15,135 census-mcp INFO chart charts\km_f937f29d_heatmap.png
+2026-12-15 23:54:18,724 census-mcp INFO chart charts\lr_e84f8561_regression.png
+2026-12-15 23:56:20,175 census-mcp INFO chart charts\q_5a8f9f37_bar.png
+2026-12-15 23:57:37,188 census-mcp WARNING tool error: Unknown group_by 'province'. Use one of: region, country, none.
+2026-12-15 23:58:48,621 census-mcp INFO chart charts\q_ecdc061f_bar.png
+2026-12-16 00:00:26,601 census-mcp WARNING tool error: Unknown group_by 'state'. Use one of: region, country, none.
+2026-12-16 00:03:59,976 census-mcp INFO chart charts\q_07c311fb_bar.png
+2026-12-16 08:17:39,742 census-mcp INFO loaded census.canada: 584 messages, 292 unique rows, offsets 0-583 (kafka)
+2026-12-16 08:17:39,896 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-16 08:17:39,896 census-mcp INFO both topics loaded in 2.6 s
+2026-12-16 08:19:20,350 census-mcp INFO chart charts\q_c4fd46f8_bar.png
+2026-12-16 08:20:44,116 census-mcp INFO chart charts\q_c4fd46f8_box.png
+2026-12-16 08:22:42,265 census-mcp INFO chart charts\lr_7eab04be_regression.png
+2026-12-16 08:24:37,003 census-mcp INFO chart charts\lr_7eab04be_scatter.png
+2026-12-16 08:27:55,018 census-mcp INFO chart charts\km_c9ad0026_scatter.png
+2026-12-16 08:29:59,048 census-mcp INFO chart charts\km_c9ad0026_heatmap.png
+2026-12-16 08:32:29,339 census-mcp INFO chart charts\km_c9ad0026_scatter.png
+2026-12-16 08:34:41,716 census-mcp INFO chart charts\km_c9ad0026_histogram.png
+2026-12-16 09:45:44,344 census-mcp INFO loaded census.canada: 584 messages, 292 unique rows, offsets 0-583 (kafka)
+2026-12-16 09:45:44,506 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-16 09:45:44,507 census-mcp INFO both topics loaded in 2.3 s
+2026-12-16 09:47:24,326 census-mcp INFO loaded census.canada: 584 messages, 292 unique rows, offsets 0-583 (kafka)
+2026-12-16 09:47:24,477 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-16 09:47:24,477 census-mcp INFO both topics loaded in 1.3 s
+2026-12-16 09:51:21,300 census-mcp INFO chart charts\q_d537664b_box.png
+2026-12-16 09:53:44,452 census-mcp INFO loaded census.canada: 584 messages, 292 unique rows, offsets 0-583 (kafka)
+2026-12-16 09:53:44,548 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-16 09:53:44,549 census-mcp INFO both topics loaded in 0.8 s
+2026-12-16 09:55:58,505 census-mcp INFO loaded census.canada: 584 messages, 292 unique rows, offsets 0-583 (kafka)
+2026-12-16 09:55:58,613 census-mcp INFO loaded census.usa: 600 messages, 600 unique rows, offsets 0-599 (kafka)
+2026-12-16 09:55:58,613 census-mcp INFO both topics loaded in 0.7 s
+2026-12-16 09:57:36,228 census-mcp INFO chart charts\q_21effadc_bar.png
+2026-12-16 09:59:13,706 census-mcp INFO chart charts\q_21effadc_histogram.png
+2026-12-16 10:00:24,706 census-mcp INFO chart charts\q_21effadc_histogram.png

@@ -1,0 +1,293 @@
+country,region,area_code,median_age,pct_bachelor_or_higher
+Canada,Newfoundland and Labrador,1001,37.3,27.9
+Canada,Newfoundland and Labrador,1003,37.2,32.7
+Canada,Newfoundland and Labrador,1005,41.4,20.1
+Canada,Newfoundland and Labrador,1007,40.0,33.7
+Canada,Newfoundland and Labrador,1009,40.8,28.1
+Canada,Newfoundland and Labrador,1011,39.4,22.7
+Canada,Newfoundland and Labrador,1013,48.6,12.6
+Canada,Newfoundland and Labrador,1015,47.3,15.1
+Canada,Newfoundland and Labrador,1017,42.3,23.7
+Canada,Newfoundland and Labrador,1019,36.0,26.3
+Canada,Newfoundland and Labrador,1021,42.3,22.3
+Canada,Prince Edward Island,1101,39.3,19.3
+Canada,Prince Edward Island,1103,45.6,20.3
+Canada,Prince Edward Island,1105,39.9,18.4
+Canada,Nova Scotia,1201,39.7,26.0
+Canada,Nova Scotia,1203,47.7,18.9
+Canada,Nova Scotia,1205,41.7,12.0
+Canada,Nova Scotia,1207,44.2,12.5
+Canada,Nova Scotia,1209,43.3,35.6
+Canada,Nova Scotia,1211,35.0,39.9
+Canada,Nova Scotia,1213,41.0,26.9
+Canada,Nova Scotia,1215,42.7,26.5
+Canada,Nova Scotia,1217,43.2,16.1
+Canada,Nova Scotia,1219,43.7,16.6
+Canada,Nova Scotia,1221,40.3,10.0
+Canada,Nova Scotia,1223,45.3,15.5
+Canada,Nova Scotia,1225,45.6,18.1
+Canada,Nova Scotia,1227,45.0,25.3
+Canada,Nova Scotia,1229,39.4,27.2
+Canada,Nova Scotia,1231,43.2,10.0
+Canada,Nova Scotia,1233,34.5,32.8
+Canada,Nova Scotia,1235,38.2,32.0
+Canada,New Brunswick,1301,42.2,30.5
+Canada,New Brunswick,1303,34.6,28.5
+Canada,New Brunswick,1305,41.5,7.6
+Canada,New Brunswick,1307,41.8,27.8
+Canada,New Brunswick,1309,46.8,16.7
+Canada,New Brunswick,1311,49.0,25.4
+Canada,New Brunswick,1313,39.3,17.7
+Canada,New Brunswick,1315,48.2,7.7
+Canada,New Brunswick,1317,41.7,19.2
+Canada,New Brunswick,1319,46.3,14.6
+Canada,New Brunswick,1321,40.7,16.7
+Canada,New Brunswick,1323,42.8,7.4
+Canada,New Brunswick,1325,38.0,26.0
+Canada,New Brunswick,1327,42.8,29.4
+Canada,New Brunswick,1329,39.8,15.9
+Canada,Quebec,2401,40.1,25.2
+Canada,Quebec,2403,40.9,25.9
+Canada,Quebec,2405,42.1,31.4
+Canada,Quebec,2407,37.0,25.5
+Canada,Quebec,2409,46.9,10.7
+Canada,Quebec,2411,43.1,14.4
+Canada,Quebec,2413,44.8,21.3
+Canada,Quebec,2415,45.7,9.5
+Canada,Quebec,2417,40.1,32.8
+Canada,Quebec,2419,44.4,18.4
+Canada,Quebec,2421,41.3,8.3
+Canada,Quebec,2423,54.0,4.0
+Canada,Quebec,2425,43.8,6.8
+Canada,Quebec,2427,42.3,23.1
+Canada,Quebec,2429,40.7,16.5
+Canada,Quebec,2431,41.5,16.4
+Canada,Quebec,2433,37.1,25.5
+Canada,Quebec,2435,45.3,12.2
+Canada,Quebec,2437,38.3,30.5
+Canada,Quebec,2439,41.1,8.8
+Canada,Quebec,2441,41.1,22.2
+Canada,Quebec,2443,38.5,25.6
+Canada,Quebec,2445,38.9,15.2
+Canada,Quebec,2447,36.3,29.6
+Canada,Quebec,2449,38.4,21.9
+Canada,Quebec,2451,46.6,15.3
+Canada,Quebec,2453,41.4,24.4
+Canada,Quebec,2455,42.3,21.6
+Canada,Quebec,2457,45.4,30.3
+Canada,Quebec,2459,33.5,33.3
+Canada,Quebec,2461,38.3,39.5
+Canada,Quebec,2463,42.9,25.2
+Canada,Quebec,2465,43.5,18.3
+Canada,Quebec,2467,47.4,17.6
+Canada,Quebec,2469,43.4,18.6
+Canada,Quebec,2471,43.3,10.2
+Canada,Quebec,2473,38.3,23.3
+Canada,Quebec,2475,38.3,35.0
+Canada,Quebec,2477,42.9,19.6
+Canada,Quebec,2479,46.9,15.5
+Canada,Quebec,2481,35.4,24.2
+Canada,Quebec,2483,42.3,18.9
+Canada,Quebec,2485,47.2,16.3
+Canada,Quebec,2487,47.2,31.1
+Canada,Quebec,2489,47.4,14.2
+Canada,Quebec,2491,48.4,17.5
+Canada,Quebec,2493,43.8,28.6
+Canada,Quebec,2495,40.4,28.3
+Canada,Quebec,2497,50.4,5.3
+Canada,Quebec,2499,33.9,32.9
+Canada,Quebec,24101,39.6,22.5
+Canada,Quebec,24103,42.7,28.2
+Canada,Quebec,24105,40.9,33.4
+Canada,Quebec,24107,43.2,24.1
+Canada,Quebec,24109,42.0,6.7
+Canada,Quebec,24111,40.1,26.8
+Canada,Quebec,24113,39.0,32.3
+Canada,Quebec,24115,41.8,15.7
+Canada,Quebec,24117,49.5,23.1
+Canada,Quebec,24119,42.2,25.5
+Canada,Quebec,24121,43.2,14.3
+Canada,Quebec,24123,40.2,24.0
+Canada,Quebec,24125,47.2,18.5
+Canada,Quebec,24127,41.3,32.0
+Canada,Quebec,24129,38.5,31.5
+Canada,Quebec,24131,40.1,24.2
+Canada,Quebec,24133,48.1,21.3
+Canada,Quebec,24135,39.8,31.9
+Canada,Quebec,24137,41.9,21.0
+Canada,Quebec,24139,42.4,7.7
+Canada,Quebec,24141,40.1,10.0
+Canada,Quebec,24143,41.2,15.3
+Canada,Quebec,24145,44.1,35.7
+Canada,Quebec,24147,43.3,12.3
+Canada,Quebec,24149,35.6,25.4
+Canada,Quebec,24151,43.7,24.8
+Canada,Quebec,24153,41.0,18.5
+Canada,Quebec,24155,39.0,28.8
+Canada,Quebec,24157,37.7,30.0
+Canada,Quebec,24159,39.2,27.2
+Canada,Quebec,24161,38.2,34.3
+Canada,Quebec,24163,39.8,33.5
+Canada,Quebec,24165,44.1,14.7
+Canada,Quebec,24167,34.4,25.4
+Canada,Quebec,24169,50.5,15.4
+Canada,Quebec,24171,46.8,10.4
+Canada,Quebec,24173,52.3,9.9
+Canada,Quebec,24175,50.9,14.3
+Canada,Quebec,24177,44.0,21.6
+Canada,Quebec,24179,44.1,22.8
+Canada,Quebec,24181,46.9,5.0
+Canada,Quebec,24183,39.2,29.9
+Canada,Quebec,24185,49.3,19.1
+Canada,Quebec,24187,41.1,28.3
+Canada,Quebec,24189,40.5,24.1
+Canada,Quebec,24191,39.8,26.1
+Canada,Quebec,24193,42.4,13.6
+Canada,Quebec,24195,44.5,23.1
+Canada,Ontario,3501,42.5,18.1
+Canada,Ontario,3503,39.7,30.6
+Canada,Ontario,3505,41.2,13.7
+Canada,Ontario,3507,38.4,26.5
+Canada,Ontario,3509,40.2,13.4
+Canada,Ontario,3511,44.9,19.4
+Canada,Ontario,3513,42.5,14.5
+Canada,Ontario,3515,48.4,12.4
+Canada,Ontario,3517,37.7,21.2
+Canada,Ontario,3519,41.9,19.8
+Canada,Ontario,3521,44.0,9.6
+Canada,Ontario,3523,41.1,14.7
+Canada,Ontario,3525,38.2,22.1
+Canada,Ontario,3527,34.2,27.5
+Canada,Ontario,3529,46.8,9.4
+Canada,Ontario,3531,46.2,15.9
+Canada,Ontario,3533,42.9,24.3
+Canada,Ontario,3535,44.0,30.7
+Canada,Ontario,3537,48.3,13.4
+Canada,Ontario,3539,45.8,14.3
+Canada,Ontario,3541,38.6,16.9
+Canada,Ontario,3543,33.9,45.9
+Canada,Ontario,3545,37.4,23.2
+Canada,Ontario,3547,47.7,16.4
+Canada,Ontario,3549,44.6,16.1
+Canada,Ontario,3551,50.5,4.8
+Canada,Ontario,3553,43.8,17.5
+Canada,Ontario,3555,39.7,37.0
+Canada,Ontario,3557,45.0,15.6
+Canada,Ontario,3559,40.6,14.0
+Canada,Ontario,3561,45.8,14.3
+Canada,Ontario,3563,44.5,9.5
+Canada,Ontario,3565,44.0,25.7
+Canada,Ontario,3567,43.6,23.7
+Canada,Ontario,3569,45.2,9.2
+Canada,Ontario,3571,36.3,20.1
+Canada,Ontario,3573,45.5,8.3
+Canada,Ontario,3575,49.3,9.8
+Canada,Ontario,3577,40.4,28.9
+Canada,Ontario,3579,37.4,11.9
+Canada,Ontario,3581,41.5,20.2
+Canada,Ontario,3583,40.8,30.7
+Canada,Ontario,3585,34.3,23.3
+Canada,Ontario,3587,41.0,27.5
+Canada,Ontario,3589,37.7,20.5
+Canada,Ontario,3591,39.9,17.6
+Canada,Ontario,3593,34.8,4.9
+Canada,Ontario,3595,41.2,18.9
+Canada,Ontario,3597,51.1,15.1
+Canada,Manitoba,4601,39.8,4.4
+Canada,Manitoba,4603,38.8,19.8
+Canada,Manitoba,4605,43.0,22.2
+Canada,Manitoba,4607,44.9,27.1
+Canada,Manitoba,4609,40.7,22.2
+Canada,Manitoba,4611,42.2,28.6
+Canada,Manitoba,4613,46.5,19.8
+Canada,Manitoba,4615,45.6,13.1
+Canada,Manitoba,4617,37.5,21.8
+Canada,Manitoba,4619,40.9,29.6
+Canada,Manitoba,4621,36.7,25.4
+Canada,Manitoba,4623,41.8,38.8
+Canada,Manitoba,4625,45.1,13.4
+Canada,Manitoba,4627,39.0,18.6
+Canada,Manitoba,4629,43.3,25.5
+Canada,Manitoba,4631,43.9,26.6
+Canada,Manitoba,4633,39.8,26.9
+Canada,Manitoba,4635,40.2,25.5
+Canada,Manitoba,4637,41.2,26.2
+Canada,Manitoba,4639,40.7,24.0
+Canada,Manitoba,4641,40.2,22.9
+Canada,Manitoba,4643,44.0,17.3
+Canada,Manitoba,4645,47.0,20.9
+Canada,Saskatchewan,4701,44.3,11.2
+Canada,Saskatchewan,4703,36.7,32.8
+Canada,Saskatchewan,4705,34.6,27.2
+Canada,Saskatchewan,4707,42.5,20.6
+Canada,Saskatchewan,4709,40.1,34.6
+Canada,Saskatchewan,4711,42.5,19.5
+Canada,Saskatchewan,4713,37.7,31.7
+Canada,Saskatchewan,4715,37.1,34.4
+Canada,Saskatchewan,4717,41.0,5.2
+Canada,Saskatchewan,4719,50.3,4.6
+Canada,Saskatchewan,4721,31.8,28.5
+Canada,Saskatchewan,4723,40.0,31.8
+Canada,Saskatchewan,4725,43.7,23.4
+Canada,Saskatchewan,4727,41.7,16.8
+Canada,Saskatchewan,4729,41.0,28.0
+Canada,Saskatchewan,4731,42.5,25.0
+Canada,Saskatchewan,4733,44.5,15.6
+Canada,Saskatchewan,4735,35.4,31.6
+Canada,Alberta,4801,33.8,27.4
+Canada,Alberta,4803,42.5,34.9
+Canada,Alberta,4805,37.4,20.7
+Canada,Alberta,4807,40.8,18.0
+Canada,Alberta,4809,43.4,9.5
+Canada,Alberta,4811,38.2,16.1
+Canada,Alberta,4813,48.3,9.9
+Canada,Alberta,4815,50.1,7.2
+Canada,Alberta,4817,42.9,11.8
+Canada,Alberta,4819,49.6,25.4
+Canada,Alberta,4821,43.6,14.9
+Canada,Alberta,4823,42.8,8.4
+Canada,Alberta,4825,43.3,21.1
+Canada,Alberta,4827,37.1,34.6
+Canada,Alberta,4829,46.6,24.7
+Canada,Alberta,4831,43.4,27.8
+Canada,Alberta,4833,41.7,21.0
+Canada,Alberta,4835,44.6,13.3
+Canada,Alberta,4837,42.3,30.6
+Canada,British Columbia,5901,39.3,28.5
+Canada,British Columbia,5903,45.1,4.0
+Canada,British Columbia,5905,38.3,31.2
+Canada,British Columbia,5907,37.5,38.6
+Canada,British Columbia,5909,47.5,16.4
+Canada,British Columbia,5911,41.6,19.0
+Canada,British Columbia,5913,40.7,19.0
+Canada,British Columbia,5915,44.1,8.8
+Canada,British Columbia,5917,43.2,18.1
+Canada,British Columbia,5919,45.4,22.7
+Canada,British Columbia,5921,40.1,22.3
+Canada,British Columbia,5923,42.9,11.3
+Canada,British Columbia,5925,44.9,9.2
+Canada,British Columbia,5927,41.4,28.8
+Canada,British Columbia,5929,39.3,27.9
+Canada,British Columbia,5931,48.1,11.6
+Canada,British Columbia,5933,39.3,32.7
+Canada,British Columbia,5935,42.3,17.1
+Canada,British Columbia,5937,40.4,23.9
+Canada,British Columbia,5939,43.7,12.0
+Canada,British Columbia,5941,47.6,8.9
+Canada,British Columbia,5943,37.4,25.2
+Canada,British Columbia,5945,41.7,20.7
+Canada,British Columbia,5947,47.5,28.1
+Canada,British Columbia,5949,38.5,36.8
+Canada,British Columbia,5951,40.3,30.3
+Canada,British Columbia,5953,43.0,16.3
+Canada,British Columbia,5955,42.0,15.4
+Canada,Yukon,6001,45.5,7.1
+Canada,Northwest Territories,6101,44.0,11.6
+Canada,Northwest Territories,6103,39.3,23.8
+Canada,Northwest Territories,6105,47.1,21.9
+Canada,Northwest Territories,6107,41.9,24.0
+Canada,Northwest Territories,6109,39.9,4.0
+Canada,Northwest Territories,6111,42.1,28.7
+Canada,Nunavut,6201,40.4,13.6
+Canada,Nunavut,6203,43.5,15.9
+Canada,Nunavut,6205,49.0,9.7

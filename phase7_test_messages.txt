@@ -1,0 +1,17 @@
+# Phase 7: 15 test messages written BEFORE looking at any answer (4 compare, 4 regression, 4 cluster, 3 tricky).
+# Run:  python census_chat.py --script phase7_test_messages.txt --trace > phase7_output.txt
+which canadian provinces have the oldest population on average?
+compare unemployment between canada and the us, i want to see the spread
+what are the top 5 states for share of people born abroad
+how does household income in usd compare between the two countries? use medians
+is income in us counties explained by how many people have a degree?
+for canada can you predict unemployment from education and age
+does population density have an effect on the share of immigrants in both countries
+what's the relationship between median age and seniors share in canadian divisions, draw the line
+split us counties into 3 groups by age and household size
+can u cluster canadian areas by income education and unemployment, choose k yourself
+group areas from both countries by density and foreign born into 5 clusters, show the centroids heatmap
+cluster us counties by income and education into 4 groups and draw a regression line through them
+how does income vary across regions
+show me the average median_salary per province
+compare the education level of US states as a scatter plot

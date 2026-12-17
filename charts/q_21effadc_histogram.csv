@@ -1,0 +1,280 @@
+country,region,area_code,median_household_income_usd
+Canada,Newfoundland and Labrador,1001,45218.0
+Canada,Newfoundland and Labrador,1003,65929.0
+Canada,Newfoundland and Labrador,1005,49101.0
+Canada,Newfoundland and Labrador,1007,70467.0
+Canada,Newfoundland and Labrador,1009,60230.0
+Canada,Newfoundland and Labrador,1011,51662.0
+Canada,Newfoundland and Labrador,1013,48349.0
+Canada,Newfoundland and Labrador,1015,47117.0
+Canada,Newfoundland and Labrador,1017,47791.0
+Canada,Newfoundland and Labrador,1019,46750.0
+Canada,Newfoundland and Labrador,1021,46765.0
+Canada,Prince Edward Island,1101,53286.0
+Canada,Prince Edward Island,1103,55826.0
+Canada,Prince Edward Island,1105,40505.0
+Canada,Nova Scotia,1201,51809.0
+Canada,Nova Scotia,1203,50906.0
+Canada,Nova Scotia,1205,50402.0
+Canada,Nova Scotia,1207,37269.0
+Canada,Nova Scotia,1209,68570.0
+Canada,Nova Scotia,1211,62115.0
+Canada,Nova Scotia,1213,43985.0
+Canada,Nova Scotia,1215,56523.0
+Canada,Nova Scotia,1217,49816.0
+Canada,Nova Scotia,1219,41871.0
+Canada,Nova Scotia,1221,57940.0
+Canada,Nova Scotia,1223,46825.0
+Canada,Nova Scotia,1225,53693.0
+Canada,Nova Scotia,1227,64842.0
+Canada,Nova Scotia,1229,50770.0
+Canada,Nova Scotia,1231,43448.0
+Canada,Nova Scotia,1233,64353.0
+Canada,Nova Scotia,1235,68567.0
+Canada,New Brunswick,1301,73324.0
+Canada,New Brunswick,1303,61647.0
+Canada,New Brunswick,1305,49741.0
+Canada,New Brunswick,1307,65577.0
+Canada,New Brunswick,1309,48935.0
+Canada,New Brunswick,1311,59727.0
+Canada,New Brunswick,1313,40317.0
+Canada,New Brunswick,1315,43599.0
+Canada,New Brunswick,1317,54866.0
+Canada,New Brunswick,1319,43496.0
+Canada,New Brunswick,1321,44378.0
+Canada,New Brunswick,1323,47772.0
+Canada,New Brunswick,1325,53604.0
+Canada,New Brunswick,1327,58801.0
+Canada,New Brunswick,1329,42788.0
+Canada,Quebec,2401,60733.0
+Canada,Quebec,2403,56395.0
+Canada,Quebec,2405,60342.0
+Canada,Quebec,2407,39205.0
+Canada,Quebec,2409,47924.0
+Canada,Quebec,2411,55850.0
+Canada,Quebec,2413,41873.0
+Canada,Quebec,2415,39799.0
+Canada,Quebec,2417,61217.0
+Canada,Quebec,2419,57166.0
+Canada,Quebec,2421,42491.0
+Canada,Quebec,2423,40999.0
+Canada,Quebec,2425,32170.0
+Canada,Quebec,2427,51289.0
+Canada,Quebec,2429,42287.0
+Canada,Quebec,2431,52114.0
+Canada,Quebec,2433,57559.0
+Canada,Quebec,2435,41510.0
+Canada,Quebec,2437,67459.0
+Canada,Quebec,2439,40476.0
+Canada,Quebec,2441,61186.0
+Canada,Quebec,2443,55013.0
+Canada,Quebec,2445,44260.0
+Canada,Quebec,2447,68273.0
+Canada,Quebec,2449,52131.0
+Canada,Quebec,2451,42797.0
+Canada,Quebec,2453,58138.0
+Canada,Quebec,2455,56289.0
+Canada,Quebec,2457,71225.0
+Canada,Quebec,2459,66330.0
+Canada,Quebec,2461,69363.0
+Canada,Quebec,2463,55793.0
+Canada,Quebec,2465,37562.0
+Canada,Quebec,2467,57467.0
+Canada,Quebec,2469,46704.0
+Canada,Quebec,2471,32164.0
+Canada,Quebec,2473,50346.0
+Canada,Quebec,2475,67507.0
+Canada,Quebec,2477,53115.0
+Canada,Quebec,2479,42436.0
+Canada,Quebec,2481,43081.0
+Canada,Quebec,2483,44755.0
+Canada,Quebec,2485,45908.0
+Canada,Quebec,2487,56461.0
+Canada,Quebec,2489,53414.0
+Canada,Quebec,2491,48819.0
+Canada,Quebec,2493,60211.0
+Canada,Quebec,2495,60301.0
+Canada,Quebec,2497,33826.0
+Canada,Quebec,2499,64347.0
+Canada,Quebec,24101,46659.0
+Canada,Quebec,24103,61369.0
+Canada,Quebec,24105,62499.0
+Canada,Quebec,24107,54982.0
+Canada,Quebec,24109,33658.0
+Canada,Quebec,24111,43539.0
+Canada,Quebec,24113,59665.0
+Canada,Quebec,24115,42211.0
+Canada,Quebec,24117,42384.0
+Canada,Quebec,24119,51321.0
+Canada,Quebec,24121,41908.0
+Canada,Quebec,24123,56268.0
+Canada,Quebec,24125,45621.0
+Canada,Quebec,24127,55538.0
+Canada,Quebec,24129,64022.0
+Canada,Quebec,24131,54925.0
+Canada,Quebec,24133,50073.0
+Canada,Quebec,24135,64227.0
+Canada,Quebec,24137,58122.0
+Canada,Quebec,24139,34788.0
+Canada,Quebec,24141,42457.0
+Canada,Quebec,24143,46144.0
+Canada,Quebec,24145,79277.0
+Canada,Quebec,24147,39863.0
+Canada,Quebec,24149,40114.0
+Canada,Quebec,24151,49419.0
+Canada,Quebec,24153,52287.0
+Canada,Quebec,24155,68109.0
+Canada,Quebec,24157,56321.0
+Canada,Quebec,24159,59067.0
+Canada,Quebec,24161,61144.0
+Canada,Quebec,24163,64487.0
+Canada,Quebec,24165,50862.0
+Canada,Quebec,24167,54380.0
+Canada,Quebec,24169,50369.0
+Canada,Quebec,24171,45740.0
+Canada,Quebec,24173,44141.0
+Canada,Quebec,24175,39800.0
+Canada,Quebec,24177,65698.0
+Canada,Quebec,24179,50818.0
+Canada,Quebec,24181,38699.0
+Canada,Quebec,24183,49974.0
+Canada,Quebec,24185,37700.0
+Canada,Quebec,24187,56654.0
+Canada,Quebec,24189,63329.0
+Canada,Quebec,24191,57142.0
+Canada,Quebec,24193,48994.0
+Canada,Quebec,24195,51958.0
+Canada,Ontario,3501,60197.0
+Canada,Ontario,3503,68213.0
+Canada,Ontario,3505,47085.0
+Canada,Ontario,3507,62893.0
+Canada,Ontario,3509,44150.0
+Canada,Ontario,3511,49211.0
+Canada,Ontario,3513,37495.0
+Canada,Ontario,3515,41527.0
+Canada,Ontario,3517,67872.0
+Canada,Ontario,3519,60731.0
+Canada,Ontario,3521,32596.0
+Canada,Ontario,3523,41568.0
+Canada,Ontario,3525,44059.0
+Canada,Ontario,3527,59231.0
+Canada,Ontario,3531,47379.0
+Canada,Ontario,3533,51331.0
+Canada,Ontario,3535,62120.0
+Canada,Ontario,3537,47068.0
+Canada,Ontario,3539,35202.0
+Canada,Ontario,3541,47538.0
+Canada,Ontario,3543,83038.0
+Canada,Ontario,3545,52734.0
+Canada,Ontario,3547,42274.0
+Canada,Ontario,3549,40157.0
+Canada,Ontario,3551,41200.0
+Canada,Ontario,3553,42546.0
+Canada,Ontario,3555,73655.0
+Canada,Ontario,3557,45706.0
+Canada,Ontario,3559,51960.0
+Canada,Ontario,3561,54158.0
+Canada,Ontario,3563,35623.0
+Canada,Ontario,3565,62631.0
+Canada,Ontario,3567,61256.0
+Canada,Ontario,3569,28942.0
+Canada,Ontario,3571,52916.0
+Canada,Ontario,3573,41256.0
+Canada,Ontario,3575,34888.0
+Canada,Ontario,3577,63847.0
+Canada,Ontario,3579,36791.0
+Canada,Ontario,3581,54215.0
+Canada,Ontario,3583,62909.0
+Canada,Ontario,3585,49369.0
+Canada,Ontario,3587,45498.0
+Canada,Ontario,3589,53201.0
+Canada,Ontario,3591,53631.0
+Canada,Ontario,3593,48418.0
+Canada,Ontario,3595,48749.0
+Canada,Ontario,3597,36167.0
+Canada,Manitoba,4601,36437.0
+Canada,Manitoba,4603,53752.0
+Canada,Manitoba,4605,49250.0
+Canada,Manitoba,4607,47597.0
+Canada,Manitoba,4609,48905.0
+Canada,Manitoba,4611,59560.0
+Canada,Manitoba,4613,41789.0
+Canada,Manitoba,4615,55546.0
+Canada,Manitoba,4617,44640.0
+Canada,Manitoba,4619,62439.0
+Canada,Manitoba,4621,48766.0
+Canada,Manitoba,4623,69114.0
+Canada,Manitoba,4625,42586.0
+Canada,Manitoba,4627,50976.0
+Canada,Manitoba,4629,63779.0
+Canada,Manitoba,4631,57856.0
+Canada,Manitoba,4633,55646.0
+Canada,Manitoba,4635,60194.0
+Canada,Manitoba,4637,57513.0
+Canada,Manitoba,4639,49861.0
+Canada,Manitoba,4641,49244.0
+Canada,Manitoba,4643,51849.0
+Canada,Manitoba,4645,55814.0
+Canada,Saskatchewan,4701,46756.0
+Canada,Saskatchewan,4703,54009.0
+Canada,Saskatchewan,4705,59964.0
+Canada,Saskatchewan,4707,58805.0
+Canada,Saskatchewan,4709,58110.0
+Canada,Saskatchewan,4711,44805.0
+Canada,Saskatchewan,4713,55086.0
+Canada,Saskatchewan,4715,68026.0
+Canada,Saskatchewan,4717,47030.0
+Canada,Saskatchewan,4719,39872.0
+Canada,Saskatchewan,4721,59847.0
+Canada,Saskatchewan,4723,66054.0
+Canada,Saskatchewan,4725,63438.0
+Canada,Saskatchewan,4727,51584.0
+Canada,Saskatchewan,4729,62879.0
+Canada,Saskatchewan,4731,40621.0
+Canada,Saskatchewan,4733,44029.0
+Canada,Saskatchewan,4735,68867.0
+Canada,Alberta,4801,50767.0
+Canada,Alberta,4803,82831.0
+Canada,Alberta,4805,47936.0
+Canada,Alberta,4807,54976.0
+Canada,Alberta,4809,34952.0
+Canada,Alberta,4811,42897.0
+Canada,Alberta,4813,51004.0
+Canada,Alberta,4815,40276.0
+Canada,Alberta,4817,41766.0
+Canada,Alberta,4819,61639.0
+Canada,Alberta,4821,44987.0
+Canada,Alberta,4823,37035.0
+Canada,Alberta,4825,45954.0
+Canada,Alberta,4827,65495.0
+Canada,Alberta,4829,64596.0
+Canada,Alberta,4831,66975.0
+Canada,Alberta,4833,52492.0
+Canada,Alberta,4835,60048.0
+Canada,Alberta,4837,60848.0
+Canada,British Columbia,5901,58808.0
+Canada,British Columbia,5903,40450.0
+Canada,British Columbia,5905,68280.0
+Canada,British Columbia,5907,69429.0
+Canada,British Columbia,5909,50800.0
+Canada,British Columbia,5911,39019.0
+Canada,British Columbia,5913,58360.0
+Canada,British Columbia,5915,28598.0
+Canada,British Columbia,5917,45790.0
+Canada,British Columbia,5919,61960.0
+Canada,British Columbia,5921,64892.0
+Canada,British Columbia,5923,43983.0
+Canada,British Columbia,5925,40012.0
+Canada,British Columbia,5927,58157.0
+Canada,British Columbia,5929,50400.0
+Canada,British Columbia,5931,53206.0
+Canada,British Columbia,5933,64212.0
+Canada,British Columbia,5935,49312.0
+Canada,British Columbia,5939,44150.0
+Canada,British Columbia,5941,49831.0
+Canada,British Columbia,5943,63930.0
+Canada,British Columbia,5945,47607.0
+Canada,British Columbia,5947,57072.0
+Canada,British Columbia,5949,69543.0
+Canada,British Columbia,5953,43497.0
+Canada,British Columbia,5955,47890.0

@@ -1,0 +1,16 @@
+# C1 / A3 / A4: the 8-message test conversation (all 6 chart types, both algorithms, one /topic switch,
+# one follow-up, one refused chart). Run:
+#   python census_chat.py --script demo_conversation.txt --trace
+/topics
+Compare the median age of Canadian provinces and US states 
+now as a box plot
+/topic usa
+Does education explain household income? Show the regression line
+show actual vs predicted for that regression as a scatter plot
+Cluster US counties into 4 groups by income and education
+now show the centroids as a heatmap
+/topic auto
+Average unemployment in Canada as a scatter plot
+Show the distribution of the share of immigrants in both countries as a histogram
+/charts
+/stats

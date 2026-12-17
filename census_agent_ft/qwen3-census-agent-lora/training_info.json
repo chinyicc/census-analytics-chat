@@ -1,0 +1,24 @@
+{
+  "method": "tool-use LoRA (agent)",
+  "agent": "census",
+  "trained_at": "2026-12-13 01:29:33",
+  "base_model": "Qwen/Qwen3-0.6B",
+  "knowledge_model": "None",
+  "knowledge_model_kind": "base",
+  "agent_system_prompt": "You are a census analytics assistant. Data: Kafka topics census.canada (Canadian census divisions, provinces) and census.usa (US counties, states); synthetic practice data.\nTools: compare / average / top / which region -> query_census. predict / explain / relationship / effect of -> run_linear_regression. group / cluster / segment / similar -> run_kmeans. Then call plot_chart with the dataset_id. Which data is available -> list_topics. What a column means -> answer from the columns below, with no tool.\nTopic: Canadian / provinces -> canada; US / states / counties -> usa; compare / both / vs -> both. With both, use median_household_income_usd for income. A follow-up like \"now as a box plot\" reuses the same dataset_id. If a chart is refused, pick one from allowed_charts. After the chart, answer in 1-2 sentences with the key numbers (R\u00b2 on the test set for a regression; k and the cluster sizes for KMeans).\nColumns: population (persons); land_area_km2 (km\u00b2); pop_density (people per km\u00b2); median_age (years); pct_age_65_plus (% aged 65+); median_household_income (CAD or USD); median_household_income_usd (USD, Canada converted at 1.3415 CAD per USD); pct_bachelor_or_higher (% of adults with a bachelor's degree, Canada ages 25-64, USA 25+); unemployment_rate (% of the labour force, Canada 15+, USA 16+); avg_household_size (persons); pct_foreign_born (% born outside the country).",
+  "enable_thinking": false,
+  "tools": [
+    "list_topics",
+    "query_census",
+    "run_linear_regression",
+    "run_kmeans",
+    "plot_chart"
+  ],
+  "trajectories": 42,
+  "epochs": 2,
+  "learning_rate": 0.0002,
+  "max_seq_len": 2560,
+  "eval_success_before": 2,
+  "eval_success_after": 12,
+  "eval_tasks": 12
+}

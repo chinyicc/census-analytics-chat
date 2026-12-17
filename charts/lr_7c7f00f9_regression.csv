@@ -1,0 +1,893 @@
+country,region,area_code,median_age,pct_age_65_plus
+Canada,Newfoundland and Labrador,1001,37.3,15.1
+Canada,Newfoundland and Labrador,1003,37.2,15.6
+Canada,Newfoundland and Labrador,1005,41.4,19.8
+Canada,Newfoundland and Labrador,1007,40.0,16.9
+Canada,Newfoundland and Labrador,1009,40.8,20.1
+Canada,Newfoundland and Labrador,1011,39.4,15.9
+Canada,Newfoundland and Labrador,1013,48.6,24.1
+Canada,Newfoundland and Labrador,1015,47.3,22.7
+Canada,Newfoundland and Labrador,1017,42.3,18.1
+Canada,Newfoundland and Labrador,1019,36.0,10.3
+Canada,Newfoundland and Labrador,1021,42.3,16.9
+Canada,Prince Edward Island,1101,39.3,17.2
+Canada,Prince Edward Island,1103,45.6,25.9
+Canada,Prince Edward Island,1105,39.9,17.9
+Canada,Nova Scotia,1201,39.7,15.4
+Canada,Nova Scotia,1203,47.7,24.5
+Canada,Nova Scotia,1205,41.7,21.1
+Canada,Nova Scotia,1207,44.2,24.9
+Canada,Nova Scotia,1209,43.3,20.7
+Canada,Nova Scotia,1211,35.0,14.3
+Canada,Nova Scotia,1213,41.0,16.0
+Canada,Nova Scotia,1215,42.7,21.0
+Canada,Nova Scotia,1217,43.2,26.4
+Canada,Nova Scotia,1219,43.7,15.2
+Canada,Nova Scotia,1221,40.3,14.8
+Canada,Nova Scotia,1223,45.3,23.0
+Canada,Nova Scotia,1225,45.6,22.7
+Canada,Nova Scotia,1227,45.0,19.8
+Canada,Nova Scotia,1229,39.4,17.3
+Canada,Nova Scotia,1231,43.2,20.8
+Canada,Nova Scotia,1233,34.5,11.4
+Canada,Nova Scotia,1235,38.2,15.7
+Canada,New Brunswick,1301,42.2,15.3
+Canada,New Brunswick,1303,34.6,10.6
+Canada,New Brunswick,1305,41.5,17.1
+Canada,New Brunswick,1307,41.8,19.4
+Canada,New Brunswick,1309,46.8,21.5
+Canada,New Brunswick,1311,49.0,24.7
+Canada,New Brunswick,1313,39.3,17.7
+Canada,New Brunswick,1315,48.2,26.5
+Canada,New Brunswick,1317,41.7,18.4
+Canada,New Brunswick,1319,46.3,25.6
+Canada,New Brunswick,1321,40.7,19.8
+Canada,New Brunswick,1323,42.8,18.4
+Canada,New Brunswick,1325,38.0,18.1
+Canada,New Brunswick,1327,42.8,22.4
+Canada,New Brunswick,1329,39.8,16.3
+Canada,Quebec,2401,40.1,20.0
+Canada,Quebec,2403,40.9,16.1
+Canada,Quebec,2405,42.1,14.5
+Canada,Quebec,2407,37.0,20.5
+Canada,Quebec,2409,46.9,25.1
+Canada,Quebec,2411,43.1,23.6
+Canada,Quebec,2413,44.8,20.2
+Canada,Quebec,2415,45.7,22.9
+Canada,Quebec,2417,40.1,15.4
+Canada,Quebec,2419,44.4,20.8
+Canada,Quebec,2421,41.3,21.7
+Canada,Quebec,2423,54.0,26.9
+Canada,Quebec,2425,43.8,19.3
+Canada,Quebec,2427,42.3,21.2
+Canada,Quebec,2429,40.7,19.6
+Canada,Quebec,2431,41.5,17.5
+Canada,Quebec,2433,37.1,14.1
+Canada,Quebec,2435,45.3,23.5
+Canada,Quebec,2437,38.3,13.5
+Canada,Quebec,2439,41.1,14.2
+Canada,Quebec,2441,41.1,24.1
+Canada,Quebec,2443,38.5,17.8
+Canada,Quebec,2445,38.9,10.4
+Canada,Quebec,2447,36.3,11.6
+Canada,Quebec,2449,38.4,11.8
+Canada,Quebec,2451,46.6,23.9
+Canada,Quebec,2453,41.4,20.4
+Canada,Quebec,2455,42.3,23.8
+Canada,Quebec,2457,45.4,19.7
+Canada,Quebec,2459,33.5,11.6
+Canada,Quebec,2461,38.3,12.9
+Canada,Quebec,2463,42.9,19.9
+Canada,Quebec,2465,43.5,22.8
+Canada,Quebec,2467,47.4,23.5
+Canada,Quebec,2469,43.4,19.3
+Canada,Quebec,2471,43.3,20.2
+Canada,Quebec,2473,38.3,14.9
+Canada,Quebec,2475,38.3,23.6
+Canada,Quebec,2477,42.9,20.7
+Canada,Quebec,2479,46.9,20.1
+Canada,Quebec,2481,35.4,13.1
+Canada,Quebec,2483,42.3,22.4
+Canada,Quebec,2485,47.2,22.0
+Canada,Quebec,2487,47.2,23.1
+Canada,Quebec,2489,47.4,27.4
+Canada,Quebec,2491,48.4,24.4
+Canada,Quebec,2493,43.8,17.7
+Canada,Quebec,2495,40.4,18.4
+Canada,Quebec,2497,50.4,25.4
+Canada,Quebec,2499,33.9,11.0
+Canada,Quebec,24101,39.6,19.6
+Canada,Quebec,24103,42.7,16.2
+Canada,Quebec,24105,40.9,19.9
+Canada,Quebec,24107,43.2,21.7
+Canada,Quebec,24109,42.0,19.2
+Canada,Quebec,24111,40.1,11.8
+Canada,Quebec,24113,39.0,18.8
+Canada,Quebec,24115,41.8,17.5
+Canada,Quebec,24117,49.5,26.1
+Canada,Quebec,24119,42.2,16.5
+Canada,Quebec,24121,43.2,23.4
+Canada,Quebec,24123,40.2,13.9
+Canada,Quebec,24125,47.2,27.6
+Canada,Quebec,24127,41.3,15.0
+Canada,Quebec,24129,38.5,18.7
+Canada,Quebec,24131,40.1,21.7
+Canada,Quebec,24133,48.1,24.6
+Canada,Quebec,24135,39.8,18.2
+Canada,Quebec,24137,41.9,18.9
+Canada,Quebec,24139,42.4,25.5
+Canada,Quebec,24141,40.1,15.4
+Canada,Quebec,24143,41.2,17.5
+Canada,Quebec,24145,44.1,17.8
+Canada,Quebec,24147,43.3,18.4
+Canada,Quebec,24149,35.6,8.8
+Canada,Quebec,24151,43.7,22.3
+Canada,Quebec,24153,41.0,18.2
+Canada,Quebec,24155,39.0,15.3
+Canada,Quebec,24157,37.7,17.1
+Canada,Quebec,24159,39.2,14.3
+Canada,Quebec,24161,38.2,14.1
+Canada,Quebec,24163,39.8,13.7
+Canada,Quebec,24165,44.1,17.0
+Canada,Quebec,24167,34.4,9.7
+Canada,Quebec,24169,50.5,26.1
+Canada,Quebec,24171,46.8,24.1
+Canada,Quebec,24173,52.3,29.4
+Canada,Quebec,24175,50.9,27.8
+Canada,Quebec,24177,44.0,19.9
+Canada,Quebec,24179,44.1,18.1
+Canada,Quebec,24181,46.9,24.8
+Canada,Quebec,24183,39.2,19.6
+Canada,Quebec,24185,49.3,27.0
+Canada,Quebec,24187,41.1,18.9
+Canada,Quebec,24189,40.5,23.2
+Canada,Quebec,24191,39.8,19.1
+Canada,Quebec,24193,42.4,18.3
+Canada,Quebec,24195,44.5,27.1
+Canada,Ontario,3501,42.5,25.2
+Canada,Ontario,3503,39.7,13.7
+Canada,Ontario,3505,41.2,23.6
+Canada,Ontario,3507,38.4,18.0
+Canada,Ontario,3509,40.2,18.2
+Canada,Ontario,3511,44.9,16.4
+Canada,Ontario,3513,42.5,17.6
+Canada,Ontario,3515,48.4,27.8
+Canada,Ontario,3517,37.7,17.0
+Canada,Ontario,3519,41.9,14.5
+Canada,Ontario,3521,44.0,19.0
+Canada,Ontario,3523,41.1,15.3
+Canada,Ontario,3525,38.2,15.6
+Canada,Ontario,3527,34.2,6.1
+Canada,Ontario,3529,46.8,24.1
+Canada,Ontario,3531,46.2,24.1
+Canada,Ontario,3533,42.9,27.1
+Canada,Ontario,3535,44.0,14.9
+Canada,Ontario,3537,48.3,20.3
+Canada,Ontario,3539,45.8,22.2
+Canada,Ontario,3541,38.6,16.9
+Canada,Ontario,3543,33.9,12.3
+Canada,Ontario,3545,37.4,17.3
+Canada,Ontario,3547,47.7,22.8
+Canada,Ontario,3549,44.6,20.1
+Canada,Ontario,3551,50.5,25.5
+Canada,Ontario,3553,43.8,19.2
+Canada,Ontario,3555,39.7,14.6
+Canada,Ontario,3557,45.0,18.3
+Canada,Ontario,3559,40.6,16.3
+Canada,Ontario,3561,45.8,26.7
+Canada,Ontario,3563,44.5,18.2
+Canada,Ontario,3565,44.0,17.5
+Canada,Ontario,3567,43.6,23.2
+Canada,Ontario,3569,45.2,21.0
+Canada,Ontario,3571,36.3,15.1
+Canada,Ontario,3573,45.5,23.8
+Canada,Ontario,3575,49.3,27.7
+Canada,Ontario,3577,40.4,18.1
+Canada,Ontario,3579,37.4,14.9
+Canada,Ontario,3581,41.5,18.2
+Canada,Ontario,3583,40.8,17.4
+Canada,Ontario,3585,34.3,13.9
+Canada,Ontario,3587,41.0,15.4
+Canada,Ontario,3589,37.7,11.2
+Canada,Ontario,3591,39.9,17.2
+Canada,Ontario,3593,34.8,11.0
+Canada,Ontario,3595,41.2,16.8
+Canada,Ontario,3597,51.1,27.1
+Canada,Manitoba,4601,39.8,15.1
+Canada,Manitoba,4603,38.8,18.4
+Canada,Manitoba,4605,43.0,20.5
+Canada,Manitoba,4607,44.9,16.9
+Canada,Manitoba,4609,40.7,18.3
+Canada,Manitoba,4611,42.2,19.9
+Canada,Manitoba,4613,46.5,22.8
+Canada,Manitoba,4615,45.6,22.2
+Canada,Manitoba,4617,37.5,16.4
+Canada,Manitoba,4619,40.9,16.9
+Canada,Manitoba,4621,36.7,15.9
+Canada,Manitoba,4623,41.8,17.6
+Canada,Manitoba,4625,45.1,24.2
+Canada,Manitoba,4627,39.0,16.2
+Canada,Manitoba,4629,43.3,19.9
+Canada,Manitoba,4631,43.9,22.9
+Canada,Manitoba,4633,39.8,20.5
+Canada,Manitoba,4635,40.2,17.6
+Canada,Manitoba,4637,41.2,23.8
+Canada,Manitoba,4639,40.7,18.5
+Canada,Manitoba,4641,40.2,15.0
+Canada,Manitoba,4643,44.0,21.6
+Canada,Manitoba,4645,47.0,30.6
+Canada,Saskatchewan,4701,44.3,22.3
+Canada,Saskatchewan,4703,36.7,14.0
+Canada,Saskatchewan,4705,34.6,11.9
+Canada,Saskatchewan,4707,42.5,18.3
+Canada,Saskatchewan,4709,40.1,17.3
+Canada,Saskatchewan,4711,42.5,19.8
+Canada,Saskatchewan,4713,37.7,15.0
+Canada,Saskatchewan,4715,37.1,10.6
+Canada,Saskatchewan,4717,41.0,19.0
+Canada,Saskatchewan,4719,50.3,28.0
+Canada,Saskatchewan,4721,31.8,6.6
+Canada,Saskatchewan,4723,40.0,18.9
+Canada,Saskatchewan,4725,43.7,26.9
+Canada,Saskatchewan,4727,41.7,23.6
+Canada,Saskatchewan,4729,41.0,17.4
+Canada,Saskatchewan,4731,42.5,13.9
+Canada,Saskatchewan,4733,44.5,28.2
+Canada,Saskatchewan,4735,35.4,12.6
+Canada,Alberta,4801,33.8,12.0
+Canada,Alberta,4803,42.5,22.3
+Canada,Alberta,4805,37.4,16.2
+Canada,Alberta,4807,40.8,13.9
+Canada,Alberta,4809,43.4,19.2
+Canada,Alberta,4811,38.2,16.3
+Canada,Alberta,4813,48.3,22.8
+Canada,Alberta,4815,50.1,31.5
+Canada,Alberta,4817,42.9,17.4
+Canada,Alberta,4819,49.6,24.9
+Canada,Alberta,4821,43.6,22.9
+Canada,Alberta,4823,42.8,18.6
+Canada,Alberta,4825,43.3,15.1
+Canada,Alberta,4827,37.1,14.9
+Canada,Alberta,4829,46.6,22.8
+Canada,Alberta,4831,43.4,24.0
+Canada,Alberta,4833,41.7,18.8
+Canada,Alberta,4835,44.6,21.2
+Canada,Alberta,4837,42.3,17.1
+Canada,British Columbia,5901,39.3,15.8
+Canada,British Columbia,5903,45.1,16.5
+Canada,British Columbia,5905,38.3,16.2
+Canada,British Columbia,5907,37.5,12.9
+Canada,British Columbia,5909,47.5,24.1
+Canada,British Columbia,5911,41.6,21.7
+Canada,British Columbia,5913,40.7,15.3
+Canada,British Columbia,5915,44.1,20.9
+Canada,British Columbia,5917,43.2,23.5
+Canada,British Columbia,5919,45.4,21.2
+Canada,British Columbia,5921,40.1,21.4
+Canada,British Columbia,5923,42.9,20.5
+Canada,British Columbia,5925,44.9,20.6
+Canada,British Columbia,5927,41.4,22.3
+Canada,British Columbia,5929,39.3,12.2
+Canada,British Columbia,5931,48.1,25.7
+Canada,British Columbia,5933,39.3,17.6
+Canada,British Columbia,5935,42.3,19.6
+Canada,British Columbia,5937,40.4,15.3
+Canada,British Columbia,5939,43.7,18.2
+Canada,British Columbia,5941,47.6,26.7
+Canada,British Columbia,5943,37.4,16.5
+Canada,British Columbia,5945,41.7,14.1
+Canada,British Columbia,5947,47.5,25.3
+Canada,British Columbia,5949,38.5,15.9
+Canada,British Columbia,5951,40.3,18.9
+Canada,British Columbia,5953,43.0,24.2
+Canada,British Columbia,5955,42.0,15.3
+Canada,Yukon,6001,45.5,26.8
+Canada,Northwest Territories,6101,44.0,22.2
+Canada,Northwest Territories,6103,39.3,15.1
+Canada,Northwest Territories,6105,47.1,23.5
+Canada,Northwest Territories,6107,41.9,20.2
+Canada,Northwest Territories,6109,39.9,13.8
+Canada,Northwest Territories,6111,42.1,20.4
+Canada,Nunavut,6201,40.4,20.0
+Canada,Nunavut,6203,43.5,23.2
+Canada,Nunavut,6205,49.0,29.3
+USA,Alabama,01001,44.3,21.1
+USA,Alabama,01003,39.7,15.4
+USA,Alabama,01005,39.0,18.7
+USA,Alabama,01007,35.6,8.7
+USA,Alabama,01009,47.0,24.0
+USA,Alabama,01011,39.7,19.4
+USA,Alabama,01013,41.4,19.3
+USA,Alabama,01015,44.4,18.6
+USA,Alabama,01017,35.7,17.9
+USA,Alabama,01019,36.4,14.1
+USA,Alabama,01021,40.4,20.8
+USA,Alabama,01023,39.7,19.2
+USA,Alaska,02001,39.8,19.3
+USA,Alaska,02003,36.8,15.7
+USA,Alaska,02005,39.3,17.2
+USA,Alaska,02007,49.1,25.7
+USA,Alaska,02009,44.8,22.9
+USA,Alaska,02011,40.7,19.5
+USA,Alaska,02013,43.7,22.9
+USA,Alaska,02015,40.4,13.7
+USA,Alaska,02017,43.9,22.9
+USA,Alaska,02019,40.3,14.7
+USA,Arizona,04001,42.8,25.2
+USA,Arizona,04003,38.5,18.5
+USA,Arizona,04005,42.4,18.1
+USA,Arizona,04007,47.8,27.8
+USA,Arizona,04009,36.1,16.9
+USA,Arizona,04011,41.7,19.2
+USA,Arizona,04013,45.6,20.8
+USA,Arizona,04015,41.8,16.8
+USA,Arizona,04017,40.9,18.6
+USA,Arkansas,05001,47.6,25.7
+USA,Arkansas,05003,46.8,23.4
+USA,Arkansas,05005,44.0,19.8
+USA,Arkansas,05007,45.0,24.0
+USA,Arkansas,05009,45.1,25.0
+USA,Arkansas,05011,43.1,23.0
+USA,Arkansas,05013,38.4,12.6
+USA,Arkansas,05015,46.4,23.5
+USA,Arkansas,05017,37.0,17.6
+USA,Arkansas,05019,51.4,29.3
+USA,Arkansas,05021,43.3,22.7
+USA,Arkansas,05023,37.1,14.7
+USA,California,06001,47.4,22.9
+USA,California,06003,45.4,20.9
+USA,California,06005,44.2,21.1
+USA,California,06007,45.0,24.3
+USA,California,06009,46.6,27.1
+USA,California,06011,43.6,20.9
+USA,California,06013,40.2,16.2
+USA,California,06015,41.2,14.2
+USA,Colorado,08001,42.7,15.6
+USA,Colorado,08003,43.1,18.0
+USA,Colorado,08005,38.6,16.9
+USA,Colorado,08007,42.2,21.6
+USA,Colorado,08009,42.4,20.3
+USA,Colorado,08011,42.7,17.9
+USA,Colorado,08013,42.0,17.9
+USA,Colorado,08015,51.6,25.7
+USA,Colorado,08017,45.1,24.1
+USA,Colorado,08019,41.5,20.1
+USA,Colorado,08021,46.3,23.2
+USA,Colorado,08023,40.0,16.3
+USA,Colorado,08025,42.0,20.0
+USA,Colorado,08027,41.6,20.0
+USA,Colorado,08029,38.7,12.7
+USA,Connecticut,09001,45.9,23.6
+USA,Connecticut,09003,42.0,24.1
+USA,Connecticut,09005,40.5,20.4
+USA,Connecticut,09007,42.6,14.9
+USA,Connecticut,09009,33.4,9.8
+USA,Connecticut,09011,43.1,16.9
+USA,Connecticut,09013,41.6,14.9
+USA,Connecticut,09015,37.5,16.3
+USA,Connecticut,09017,39.1,12.6
+USA,Connecticut,09019,48.8,24.3
+USA,Connecticut,09021,39.7,24.8
+USA,Connecticut,09023,40.2,21.0
+USA,Delaware,10001,35.0,14.4
+USA,Delaware,10003,40.7,19.9
+USA,Delaware,10005,47.6,22.9
+USA,Delaware,10007,42.7,22.2
+USA,Delaware,10009,42.0,15.2
+USA,Delaware,10011,40.7,20.0
+USA,Delaware,10013,36.0,13.0
+USA,Delaware,10015,40.8,17.3
+USA,Delaware,10017,40.2,18.1
+USA,Delaware,10019,41.6,21.0
+USA,Delaware,10021,39.0,15.8
+USA,District of Columbia,11001,37.2,13.7
+USA,District of Columbia,11003,42.9,23.6
+USA,District of Columbia,11005,36.2,14.1
+USA,District of Columbia,11007,45.2,22.3
+USA,Florida,12001,38.1,13.9
+USA,Florida,12003,40.6,17.1
+USA,Florida,12005,42.3,16.7
+USA,Georgia,13001,36.7,14.4
+USA,Georgia,13003,45.0,21.5
+USA,Georgia,13005,45.4,23.1
+USA,Georgia,13007,44.1,21.3
+USA,Georgia,13009,39.4,15.0
+USA,Hawaii,15001,38.8,19.3
+USA,Hawaii,15003,41.7,18.7
+USA,Hawaii,15005,42.6,23.7
+USA,Hawaii,15007,39.6,17.4
+USA,Hawaii,15009,52.0,27.4
+USA,Hawaii,15011,40.8,19.8
+USA,Hawaii,15013,38.1,20.1
+USA,Hawaii,15015,39.4,13.6
+USA,Hawaii,15017,40.1,22.4
+USA,Hawaii,15019,45.6,19.9
+USA,Hawaii,15021,38.1,15.1
+USA,Hawaii,15023,44.6,19.3
+USA,Hawaii,15025,50.3,25.3
+USA,Idaho,16001,42.9,21.9
+USA,Idaho,16003,43.6,20.3
+USA,Idaho,16005,36.1,12.9
+USA,Idaho,16007,41.4,16.0
+USA,Idaho,16009,39.7,15.5
+USA,Idaho,16011,41.6,19.3
+USA,Idaho,16013,41.3,18.5
+USA,Idaho,16015,39.2,16.3
+USA,Idaho,16017,45.4,24.8
+USA,Idaho,16019,49.0,27.3
+USA,Idaho,16021,49.4,26.6
+USA,Illinois,17001,37.9,17.0
+USA,Illinois,17003,42.6,17.2
+USA,Illinois,17005,48.4,25.0
+USA,Illinois,17007,50.6,22.9
+USA,Indiana,18001,33.2,11.0
+USA,Indiana,18003,33.9,11.4
+USA,Indiana,18005,42.8,18.6
+USA,Indiana,18007,45.7,26.6
+USA,Indiana,18009,41.3,13.4
+USA,Indiana,18011,38.8,10.2
+USA,Indiana,18013,36.8,16.2
+USA,Indiana,18015,45.9,25.1
+USA,Indiana,18017,38.8,17.3
+USA,Indiana,18019,40.1,15.2
+USA,Indiana,18021,33.4,8.8
+USA,Indiana,18023,41.8,20.3
+USA,Indiana,18025,38.4,15.9
+USA,Iowa,19001,40.6,19.5
+USA,Iowa,19003,44.2,21.7
+USA,Iowa,19005,46.6,25.2
+USA,Iowa,19007,35.8,15.0
+USA,Iowa,19009,38.9,16.5
+USA,Iowa,19011,45.8,17.3
+USA,Iowa,19013,34.0,13.6
+USA,Kansas,20001,41.5,14.9
+USA,Kansas,20003,44.1,21.6
+USA,Kansas,20005,41.3,23.1
+USA,Kansas,20007,41.4,20.0
+USA,Kansas,20009,34.5,11.1
+USA,Kansas,20011,45.1,21.3
+USA,Kansas,20013,42.3,18.8
+USA,Kentucky,21001,40.5,17.9
+USA,Kentucky,21003,40.9,25.3
+USA,Kentucky,21005,41.0,16.1
+USA,Kentucky,21007,39.5,15.8
+USA,Kentucky,21009,40.2,15.7
+USA,Kentucky,21011,37.6,12.3
+USA,Kentucky,21013,32.1,11.3
+USA,Kentucky,21015,43.0,22.0
+USA,Kentucky,21017,39.4,11.6
+USA,Kentucky,21019,40.9,18.4
+USA,Kentucky,21021,49.1,25.3
+USA,Kentucky,21023,39.1,13.5
+USA,Kentucky,21025,44.9,20.6
+USA,Kentucky,21027,46.0,22.7
+USA,Kentucky,21029,44.1,22.1
+USA,Kentucky,21031,42.7,20.2
+USA,Kentucky,21033,51.6,30.1
+USA,Kentucky,21035,40.1,19.4
+USA,Kentucky,21037,38.1,16.9
+USA,Louisiana,22001,38.2,17.0
+USA,Louisiana,22003,34.7,15.6
+USA,Louisiana,22005,38.1,13.1
+USA,Louisiana,22007,44.0,21.0
+USA,Louisiana,22009,44.8,22.6
+USA,Louisiana,22011,43.4,16.2
+USA,Louisiana,22013,41.3,20.0
+USA,Louisiana,22015,41.8,16.2
+USA,Louisiana,22017,43.1,19.9
+USA,Louisiana,22019,45.1,26.4
+USA,Louisiana,22021,44.6,23.7
+USA,Maine,23001,43.8,22.3
+USA,Maine,23003,43.5,18.6
+USA,Maine,23005,40.4,15.7
+USA,Maine,23007,42.9,22.4
+USA,Maine,23009,43.9,17.0
+USA,Maine,23011,45.1,19.5
+USA,Maine,23013,43.3,19.2
+USA,Maine,23015,44.1,21.5
+USA,Maine,23017,39.2,12.6
+USA,Maine,23019,46.8,24.3
+USA,Maine,23021,36.2,17.0
+USA,Maine,23023,50.4,27.9
+USA,Maryland,24001,42.4,16.8
+USA,Maryland,24003,55.3,34.9
+USA,Maryland,24005,38.6,16.5
+USA,Maryland,24007,39.8,15.4
+USA,Maryland,24009,43.7,22.3
+USA,Maryland,24011,42.7,18.9
+USA,Maryland,24013,48.3,24.3
+USA,Maryland,24015,33.3,10.2
+USA,Maryland,24017,45.5,19.5
+USA,Maryland,24019,35.4,6.8
+USA,Maryland,24021,45.7,20.3
+USA,Maryland,24023,41.1,16.3
+USA,Massachusetts,25001,39.5,14.0
+USA,Massachusetts,25003,44.2,18.7
+USA,Massachusetts,25005,41.3,18.1
+USA,Massachusetts,25007,40.0,19.9
+USA,Michigan,26001,50.6,26.6
+USA,Michigan,26003,43.4,17.9
+USA,Michigan,26005,40.3,18.2
+USA,Michigan,26007,42.8,20.8
+USA,Michigan,26009,40.5,20.2
+USA,Michigan,26011,45.2,24.3
+USA,Michigan,26013,39.1,20.4
+USA,Michigan,26015,37.6,14.0
+USA,Michigan,26017,36.8,11.8
+USA,Michigan,26019,34.0,13.0
+USA,Michigan,26021,33.8,12.7
+USA,Michigan,26023,41.5,18.1
+USA,Minnesota,27001,39.0,15.0
+USA,Minnesota,27003,42.1,14.3
+USA,Minnesota,27005,40.8,20.6
+USA,Minnesota,27007,47.6,29.9
+USA,Minnesota,27009,43.9,22.2
+USA,Minnesota,27011,39.6,17.3
+USA,Minnesota,27013,37.1,19.0
+USA,Minnesota,27015,31.9,7.0
+USA,Minnesota,27017,35.3,13.5
+USA,Minnesota,27019,40.6,15.8
+USA,Minnesota,27021,37.8,17.6
+USA,Minnesota,27023,40.4,19.7
+USA,Minnesota,27025,33.3,13.7
+USA,Minnesota,27027,45.6,22.8
+USA,Minnesota,27029,41.0,17.0
+USA,Minnesota,27031,44.5,20.3
+USA,Minnesota,27033,37.1,15.8
+USA,Minnesota,27035,36.9,18.9
+USA,Minnesota,27037,38.2,13.7
+USA,Minnesota,27039,43.8,23.7
+USA,Minnesota,27041,38.3,15.5
+USA,Minnesota,27043,50.0,24.5
+USA,Minnesota,27045,44.1,20.1
+USA,Minnesota,27047,49.1,23.6
+USA,Minnesota,27049,41.9,20.5
+USA,Minnesota,27051,35.8,13.3
+USA,Minnesota,27053,39.9,15.5
+USA,Minnesota,27055,45.8,26.6
+USA,Minnesota,27057,39.0,15.5
+USA,Minnesota,27059,42.3,17.3
+USA,Minnesota,27061,45.9,22.1
+USA,Minnesota,27063,44.5,18.1
+USA,Mississippi,28001,36.4,17.1
+USA,Mississippi,28003,47.9,26.1
+USA,Mississippi,28005,46.2,22.7
+USA,Mississippi,28007,44.3,22.2
+USA,Mississippi,28009,39.4,19.9
+USA,Missouri,29001,39.5,18.3
+USA,Missouri,29003,38.5,18.4
+USA,Missouri,29005,44.3,19.9
+USA,Missouri,29007,46.4,25.6
+USA,Missouri,29009,37.2,13.5
+USA,Missouri,29011,44.6,20.8
+USA,Missouri,29013,43.5,19.1
+USA,Missouri,29015,40.6,13.5
+USA,Missouri,29017,39.4,12.3
+USA,Missouri,29019,43.0,21.7
+USA,Missouri,29021,46.3,25.9
+USA,Missouri,29023,42.8,25.4
+USA,Missouri,29025,46.0,17.8
+USA,Missouri,29027,44.4,20.8
+USA,Missouri,29029,41.5,15.8
+USA,Missouri,29031,45.5,24.2
+USA,Montana,30001,40.5,16.9
+USA,Montana,30003,46.9,21.5
+USA,Montana,30005,42.4,17.0
+USA,Montana,30007,40.0,19.7
+USA,Montana,30009,45.4,20.9
+USA,Montana,30011,40.6,15.1
+USA,Montana,30013,46.7,26.2
+USA,Montana,30015,46.7,24.7
+USA,Montana,30017,39.5,18.4
+USA,Montana,30019,40.6,18.3
+USA,Montana,30021,38.7,15.3
+USA,Montana,30023,43.8,26.3
+USA,Montana,30025,44.8,17.2
+USA,Montana,30027,44.9,20.5
+USA,Montana,30029,45.0,22.9
+USA,Montana,30031,41.7,16.0
+USA,Montana,30033,39.1,15.8
+USA,Nebraska,31001,44.2,17.9
+USA,Nebraska,31003,44.3,19.3
+USA,Nebraska,31005,45.2,22.0
+USA,Nebraska,31007,37.6,16.1
+USA,Nebraska,31009,51.2,28.8
+USA,Nebraska,31011,33.8,10.2
+USA,Nebraska,31013,43.8,23.3
+USA,Nebraska,31015,45.9,20.3
+USA,Nebraska,31017,40.0,15.3
+USA,Nebraska,31019,40.8,21.4
+USA,Nebraska,31021,37.4,9.7
+USA,Nebraska,31023,42.2,20.2
+USA,Nebraska,31025,41.9,20.1
+USA,Nebraska,31027,32.7,11.6
+USA,Nebraska,31029,46.9,23.7
+USA,Nebraska,31031,42.6,21.8
+USA,Nebraska,31033,47.3,24.3
+USA,Nevada,32001,43.0,18.8
+USA,Nevada,32003,44.0,23.7
+USA,Nevada,32005,45.4,19.6
+USA,Nevada,32007,43.7,17.7
+USA,Nevada,32009,40.6,19.0
+USA,Nevada,32011,44.1,23.9
+USA,Nevada,32013,45.2,19.9
+USA,New Hampshire,33001,45.4,26.0
+USA,New Hampshire,33003,41.1,18.7
+USA,New Hampshire,33005,42.6,18.5
+USA,New Hampshire,33007,35.0,13.7
+USA,New Hampshire,33009,46.1,22.8
+USA,New Hampshire,33011,41.7,24.9
+USA,New Hampshire,33013,43.1,19.0
+USA,New Hampshire,33015,37.8,14.7
+USA,New Hampshire,33017,46.1,18.7
+USA,New Jersey,34001,42.0,23.5
+USA,New Jersey,34003,48.3,25.0
+USA,New Jersey,34005,43.0,15.4
+USA,New Jersey,34007,39.8,13.5
+USA,New Jersey,34009,44.0,22.6
+USA,New Mexico,35001,38.0,15.7
+USA,New Mexico,35003,46.9,20.4
+USA,New Mexico,35005,44.6,21.7
+USA,New Mexico,35007,43.1,20.7
+USA,New Mexico,35009,40.5,18.6
+USA,New Mexico,35011,35.8,15.7
+USA,New Mexico,35013,46.7,19.2
+USA,New Mexico,35015,38.9,18.3
+USA,New Mexico,35017,44.8,19.5
+USA,New Mexico,35019,41.8,22.3
+USA,New York,36001,46.6,25.2
+USA,New York,36003,40.9,18.0
+USA,New York,36005,38.8,13.0
+USA,New York,36007,42.1,17.6
+USA,New York,36009,40.5,15.4
+USA,New York,36011,34.0,7.8
+USA,New York,36013,41.2,15.6
+USA,New York,36015,39.9,16.8
+USA,New York,36017,43.1,20.5
+USA,New York,36019,39.9,18.0
+USA,New York,36021,46.9,23.7
+USA,New York,36023,42.1,16.6
+USA,New York,36025,42.3,16.6
+USA,New York,36027,40.9,15.3
+USA,New York,36029,36.8,15.2
+USA,New York,36031,37.5,16.6
+USA,New York,36033,44.2,19.9
+USA,New York,36035,43.7,17.1
+USA,New York,36037,44.9,24.2
+USA,New York,36039,46.0,29.0
+USA,New York,36041,43.0,15.9
+USA,New York,36043,41.2,22.7
+USA,North Carolina,37001,46.2,25.3
+USA,North Carolina,37003,38.0,14.2
+USA,North Carolina,37005,42.8,22.3
+USA,North Carolina,37007,35.0,16.5
+USA,North Carolina,37009,43.7,17.3
+USA,North Carolina,37011,42.9,20.8
+USA,North Carolina,37013,44.5,21.6
+USA,North Dakota,38001,39.0,12.8
+USA,North Dakota,38003,45.5,26.6
+USA,Ohio,39001,36.0,17.1
+USA,Ohio,39003,37.4,13.4
+USA,Ohio,39005,38.3,18.9
+USA,Ohio,39007,42.4,11.7
+USA,Ohio,39009,36.1,14.0
+USA,Ohio,39011,46.2,19.0
+USA,Ohio,39013,40.4,12.0
+USA,Ohio,39015,42.2,25.3
+USA,Ohio,39017,37.1,14.1
+USA,Ohio,39019,42.3,21.8
+USA,Ohio,39021,43.1,19.5
+USA,Oklahoma,40001,40.9,17.5
+USA,Oklahoma,40003,39.5,14.8
+USA,Oklahoma,40005,39.4,16.1
+USA,Oklahoma,40007,39.6,14.2
+USA,Oklahoma,40009,39.2,17.9
+USA,Oklahoma,40011,41.8,17.6
+USA,Oklahoma,40013,41.1,20.9
+USA,Oklahoma,40015,38.1,19.8
+USA,Oklahoma,40017,39.0,14.7
+USA,Oklahoma,40019,40.1,14.1
+USA,Oklahoma,40021,40.3,17.2
+USA,Oklahoma,40023,44.2,24.9
+USA,Oklahoma,40025,47.3,25.7
+USA,Oklahoma,40027,41.5,17.5
+USA,Oklahoma,40029,45.4,18.9
+USA,Oklahoma,40031,40.9,18.5
+USA,Oklahoma,40033,43.4,19.7
+USA,Oregon,41001,41.7,19.0
+USA,Oregon,41003,43.2,19.4
+USA,Oregon,41005,46.1,23.4
+USA,Oregon,41007,41.0,17.4
+USA,Oregon,41009,41.9,16.2
+USA,Oregon,41011,44.7,21.0
+USA,Oregon,41013,49.9,25.5
+USA,Oregon,41015,40.1,18.4
+USA,Oregon,41017,38.5,15.1
+USA,Pennsylvania,42001,41.5,15.8
+USA,Pennsylvania,42003,43.3,21.6
+USA,Pennsylvania,42005,38.7,14.6
+USA,Pennsylvania,42007,43.4,22.8
+USA,Pennsylvania,42009,33.6,15.7
+USA,Pennsylvania,42011,44.3,16.6
+USA,Pennsylvania,42013,46.0,23.7
+USA,Pennsylvania,42015,39.3,16.1
+USA,Pennsylvania,42017,41.8,14.4
+USA,Pennsylvania,42019,47.9,25.6
+USA,Pennsylvania,42021,47.2,25.3
+USA,Pennsylvania,42023,40.8,17.0
+USA,Pennsylvania,42025,41.0,16.5
+USA,Pennsylvania,42027,47.0,26.1
+USA,Pennsylvania,42029,46.2,25.0
+USA,Pennsylvania,42031,41.5,20.2
+USA,Pennsylvania,42033,42.8,21.0
+USA,Pennsylvania,42035,42.1,18.2
+USA,Pennsylvania,42037,42.2,18.0
+USA,Pennsylvania,42039,43.7,21.3
+USA,Pennsylvania,42041,46.1,22.5
+USA,Pennsylvania,42043,44.5,20.7
+USA,Pennsylvania,42045,45.6,18.0
+USA,Pennsylvania,42047,42.2,18.6
+USA,Pennsylvania,42049,39.2,16.6
+USA,Pennsylvania,42051,39.2,19.6
+USA,Rhode Island,44001,41.6,19.6
+USA,Rhode Island,44003,40.2,18.0
+USA,Rhode Island,44005,38.9,11.6
+USA,Rhode Island,44007,40.9,21.1
+USA,Rhode Island,44009,47.1,25.8
+USA,Rhode Island,44011,41.0,14.6
+USA,Rhode Island,44013,41.4,17.2
+USA,Rhode Island,44015,39.2,16.0
+USA,Rhode Island,44017,43.0,21.0
+USA,Rhode Island,44019,39.2,15.1
+USA,South Carolina,45001,49.2,24.7
+USA,South Carolina,45003,38.3,14.8
+USA,South Carolina,45005,32.8,13.0
+USA,South Carolina,45007,44.9,21.2
+USA,South Carolina,45009,39.2,18.2
+USA,South Carolina,45011,42.5,20.1
+USA,South Carolina,45013,41.9,20.0
+USA,South Carolina,45015,40.6,13.4
+USA,South Carolina,45017,42.0,19.0
+USA,South Carolina,45019,39.8,15.0
+USA,South Carolina,45021,46.3,24.9
+USA,South Dakota,46001,33.6,12.4
+USA,South Dakota,46003,40.1,15.7
+USA,South Dakota,46005,45.3,19.8
+USA,South Dakota,46007,38.6,13.0
+USA,South Dakota,46009,45.1,24.4
+USA,Tennessee,47001,46.6,22.7
+USA,Tennessee,47003,43.3,13.8
+USA,Tennessee,47005,40.4,16.9
+USA,Tennessee,47007,41.5,13.6
+USA,Tennessee,47009,37.7,18.9
+USA,Tennessee,47011,39.8,18.4
+USA,Tennessee,47013,42.5,20.1
+USA,Tennessee,47015,42.8,18.2
+USA,Tennessee,47017,44.4,21.2
+USA,Texas,48001,34.8,10.9
+USA,Texas,48003,42.4,17.9
+USA,Texas,48005,36.2,14.1
+USA,Texas,48007,44.6,23.8
+USA,Texas,48009,47.6,24.8
+USA,Texas,48011,40.9,15.4
+USA,Texas,48013,35.4,13.2
+USA,Texas,48015,48.4,23.0
+USA,Texas,48017,44.2,20.1
+USA,Texas,48019,50.4,27.7
+USA,Texas,48021,43.0,17.4
+USA,Texas,48023,43.7,20.9
+USA,Texas,48025,36.4,13.8
+USA,Texas,48027,38.6,16.3
+USA,Texas,48029,40.1,14.9
+USA,Texas,48031,44.3,22.5
+USA,Texas,48033,41.5,19.8
+USA,Utah,49001,43.9,22.1
+USA,Utah,49003,47.0,22.4
+USA,Utah,49005,43.8,22.1
+USA,Utah,49007,41.3,18.6
+USA,Utah,49009,46.7,23.4
+USA,Utah,49011,41.5,18.8
+USA,Utah,49013,39.6,16.7
+USA,Utah,49015,42.1,20.0
+USA,Utah,49017,47.1,20.0
+USA,Utah,49019,39.8,14.4
+USA,Utah,49021,36.1,16.7
+USA,Utah,49023,40.3,23.4
+USA,Utah,49025,50.7,26.2
+USA,Utah,49027,40.6,19.8
+USA,Utah,49029,43.1,20.6
+USA,Utah,49031,39.4,13.3
+USA,Utah,49033,38.8,14.4
+USA,Vermont,50001,48.7,25.4
+USA,Vermont,50003,41.4,18.0
+USA,Vermont,50005,44.9,19.9
+USA,Vermont,50007,43.0,20.5
+USA,Vermont,50009,36.8,15.1
+USA,Vermont,50011,37.8,17.6
+USA,Vermont,50013,36.1,15.9
+USA,Vermont,50015,40.9,19.8
+USA,Vermont,50017,48.1,25.4
+USA,Vermont,50019,38.5,15.1
+USA,Vermont,50021,49.8,23.3
+USA,Vermont,50023,41.1,21.8
+USA,Vermont,50025,41.1,17.7
+USA,Vermont,50027,38.4,19.1
+USA,Vermont,50029,32.9,10.3
+USA,Vermont,50031,44.2,27.8
+USA,Vermont,50033,45.6,22.4
+USA,Vermont,50035,44.0,22.7
+USA,Vermont,50037,39.1,16.1
+USA,Vermont,50039,43.3,20.1
+USA,Vermont,50041,38.2,14.8
+USA,Virginia,51001,42.0,23.4
+USA,Virginia,51003,43.7,20.6
+USA,Virginia,51005,42.4,15.4
+USA,Virginia,51007,40.5,15.8
+USA,Virginia,51009,37.0,18.5
+USA,Virginia,51011,48.3,25.8
+USA,Virginia,51013,42.6,23.5
+USA,Virginia,51015,43.0,26.6
+USA,Virginia,51017,38.5,14.2
+USA,Virginia,51019,39.4,16.2
+USA,Virginia,51021,46.9,24.0
+USA,Virginia,51023,40.2,20.0
+USA,Virginia,51025,38.0,17.9
+USA,Virginia,51027,41.3,21.4
+USA,Virginia,51029,40.0,15.3
+USA,Virginia,51031,43.0,14.7
+USA,Washington,53001,46.3,20.2
+USA,Washington,53003,36.5,11.3
+USA,Washington,53005,47.6,25.4
+USA,Washington,53007,40.2,19.4
+USA,Washington,53009,42.9,17.9
+USA,Washington,53011,42.5,19.0
+USA,Washington,53013,41.5,23.2
+USA,Washington,53015,43.2,20.5
+USA,Washington,53017,41.7,20.4
+USA,Washington,53019,44.3,28.1
+USA,Washington,53021,39.0,17.2
+USA,Washington,53023,49.2,20.5
+USA,Washington,53025,36.3,11.1
+USA,Washington,53027,46.4,25.1
+USA,West Virginia,54001,47.8,21.7
+USA,West Virginia,54003,41.2,23.0
+USA,Wisconsin,55001,48.2,22.6
+USA,Wisconsin,55003,39.8,22.9
+USA,Wisconsin,55005,39.3,17.3
+USA,Wisconsin,55007,40.6,16.8
+USA,Wisconsin,55009,39.1,13.1
+USA,Wisconsin,55011,49.6,20.2
+USA,Wyoming,56001,40.5,21.8
+USA,Wyoming,56003,49.5,24.8
+USA,Wyoming,56005,36.4,15.5
+USA,Wyoming,56007,42.5,20.1
+USA,Wyoming,56009,41.7,20.5
+USA,Wyoming,56011,43.9,17.2
+USA,Wyoming,56013,37.5,18.4
+USA,Wyoming,56015,43.4,24.4
+USA,Wyoming,56017,34.8,9.3
+USA,Wyoming,56019,44.4,25.4
+USA,Wyoming,56021,41.1,16.4
+USA,Wyoming,56023,42.9,21.1
+USA,Wyoming,56025,35.9,16.1
+USA,Wyoming,56027,35.9,19.2
+USA,Wyoming,56029,40.5,20.0
+USA,Wyoming,56031,45.7,24.6
+USA,Wyoming,56033,45.2,22.8
+USA,Wyoming,56035,36.2,12.2
+USA,Wyoming,56037,39.3,17.4
+USA,Wyoming,56039,38.6,13.8
+USA,Wyoming,56041,43.5,19.4
+USA,Wyoming,56043,41.6,21.8
+USA,Wyoming,56045,44.9,20.6
+USA,Wyoming,56047,42.2,16.4
+USA,Wyoming,56049,46.6,19.1
+USA,Wyoming,56051,40.2,17.2
+USA,Wyoming,56053,36.6,17.0
+USA,Wyoming,56055,38.4,13.8
+USA,Wyoming,56057,41.8,21.4
+USA,Wyoming,56059,48.3,20.8
+USA,Wyoming,56061,41.9,22.0
+USA,Wyoming,56063,50.8,25.3
+USA,Wyoming,56065,39.5,13.5
+USA,Wyoming,56067,42.7,22.4

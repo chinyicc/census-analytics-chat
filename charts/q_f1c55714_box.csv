@@ -1,0 +1,75 @@
+country,region,area_code,unemployment_rate
+USA,Arkansas,05001,5.2
+USA,Arkansas,05003,6.8
+USA,Arkansas,05005,8.0
+USA,Arkansas,05007,9.3
+USA,Arkansas,05009,8.3
+USA,Arkansas,05011,9.5
+USA,Arkansas,05013,7.6
+USA,Arkansas,05015,10.9
+USA,Arkansas,05017,8.7
+USA,Arkansas,05019,8.6
+USA,Arkansas,05021,6.7
+USA,Arkansas,05023,7.1
+USA,Illinois,17001,9.9
+USA,Illinois,17003,6.5
+USA,Illinois,17005,10.0
+USA,Illinois,17007,8.8
+USA,Iowa,19001,8.4
+USA,Iowa,19003,7.3
+USA,Iowa,19005,10.2
+USA,Iowa,19007,7.3
+USA,Iowa,19009,8.9
+USA,Iowa,19011,7.2
+USA,Iowa,19013,8.6
+USA,Kansas,20001,7.7
+USA,Kansas,20003,8.3
+USA,Kansas,20005,9.8
+USA,Kansas,20007,10.5
+USA,Kansas,20009,4.9
+USA,Kansas,20011,8.5
+USA,Kansas,20013,8.8
+USA,Massachusetts,25001,9.3
+USA,Massachusetts,25003,6.8
+USA,Massachusetts,25005,8.7
+USA,Massachusetts,25007,11.1
+USA,Mississippi,28001,9.9
+USA,Mississippi,28003,6.2
+USA,Mississippi,28005,4.4
+USA,Mississippi,28007,10.1
+USA,Mississippi,28009,10.6
+USA,New Jersey,34001,8.3
+USA,New Jersey,34003,6.2
+USA,New Jersey,34005,8.6
+USA,New Jersey,34007,8.5
+USA,New Jersey,34009,5.8
+USA,New Mexico,35001,8.0
+USA,New Mexico,35003,10.6
+USA,New Mexico,35005,7.5
+USA,New Mexico,35007,9.0
+USA,New Mexico,35009,10.2
+USA,New Mexico,35011,5.6
+USA,New Mexico,35013,7.5
+USA,New Mexico,35015,6.0
+USA,New Mexico,35017,9.5
+USA,New Mexico,35019,10.9
+USA,South Carolina,45001,6.2
+USA,South Carolina,45003,8.3
+USA,South Carolina,45005,1.0
+USA,South Carolina,45007,10.8
+USA,South Carolina,45009,8.9
+USA,South Carolina,45011,5.7
+USA,South Carolina,45013,8.0
+USA,South Carolina,45015,9.0
+USA,South Carolina,45017,6.3
+USA,South Carolina,45019,8.8
+USA,South Carolina,45021,10.2
+USA,Tennessee,47001,10.4
+USA,Tennessee,47003,11.4
+USA,Tennessee,47005,5.9
+USA,Tennessee,47007,6.8
+USA,Tennessee,47009,5.7
+USA,Tennessee,47011,8.2
+USA,Tennessee,47013,5.2
+USA,Tennessee,47015,9.7
+USA,Tennessee,47017,11.4
